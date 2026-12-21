@@ -1,0 +1,323 @@
+.oc-actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.oc-actions a,.oc-inquiry button{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border:1px solid var(--oc-cerulean);border-radius:8px;background:var(--oc-cerulean);color:#fff;font-size:14px;font-weight:600;text-decoration:none;min-height:48px}.oc-actions a:hover,.oc-inquiry button:hover{filter:brightness(.88)}.oc-inquiry{padding:24px;margin:24px 0;background:var(--oc-surface);border:1px solid var(--oc-line);border-radius:16px;color:#fff;font-size:16px}.oc-inquiry h3{font-family:var(--oc-display);font-weight:700;font-size:28px;margin:0 0 20px}.oc-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}.oc-inquiry label{display:block;font-size:14px;margin-bottom:14px}.oc-inquiry input:not([type=hidden]),.oc-inquiry select,.oc-inquiry textarea{display:block;width:100%;box-sizing:border-box;padding:12px;margin-top:6px;background:#fff;color:var(--oc-black);border:1px solid #888;border-radius:6px;font-size:16px;color-scheme:light}.oc-inquiry p{font-size:14px;line-height:1.6;color:var(--oc-muted);margin:12px 0}.oc-rental-meta{padding:12px 0;color:var(--oc-muted);font-size:14px;line-height:1.7}.oc-inquiry[hidden]{display:none!important}
+
+.oc-inquiry[name="rental-availability"] {
+  padding-inline: clamp(12px, 3vw, 18px);
+}
+
+.oc-inquiry-dialog .oc-inquiry[name="rental-availability"] .oc-fields {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 10px;
+}
+
+.oc-inquiry-dialog .oc-inquiry[name="rental-availability"] label {
+  min-width: 0;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 390px) {
+  .oc-inquiry-dialog label:has(> select[name="stay-type"]) {
+    grid-column: 1 / -1;
+  }
+}
+
+.oc-rental-dates {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 8px;
+}
+
+.oc-rental-dates label {
+  min-width: 0;
+}
+
+.oc-rental-dates input[type="date"] {
+  min-width: 0;
+  min-height: 44px;
+  padding-inline: 5px;
+}
+
+.oc-inquiry[name="rental-availability"] textarea {
+  min-height: 44px;
+  padding: 10px 12px;
+  line-height: 1.375;
+  resize: vertical;
+}
+
+.oc-rental-price-badge {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: baseline;
+  gap: 0 4px;
+  max-width: calc(100% - 24px);
+  border-radius: 16px;
+  font-size: 48px;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.oc-rental-badge-period { font-size: 28px; }
+
+.oc-rental-rates,
+.oc-rental-neighbors,
+.oc-rental-tiers {
+  display: grid;
+  gap: 12px;
+}
+
+.oc-rental-rates {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+}
+
+.oc-rental-neighbors {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 228px), 1fr));
+}
+
+.oc-rental-tiers {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 214px), 1fr));
+  gap: 16px;
+}
+
+.oc-rental-rates span {
+  display: block;
+  color: var(--oc-muted);
+  font-size: 14px;
+}
+
+.oc-rental-rates strong,
+.oc-rental-amount {
+  font-size: 32px;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.oc-rental-rates strong {
+  display: block;
+  margin-top: 2px;
+  color: var(--oc-white);
+}
+
+.oc-rental-pricing-card {
+  flex: 0 0 auto;
+  max-width: 100%;
+}
+
+.oc-rental-price-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
+
+.oc-rental-starting-rate,
+.oc-rental-tier-rate {
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.oc-rental-starting-rate { font-size: 60px; }
+.oc-rental-period { font-size: 28px; }
+
+.oc-rental-price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  font-size: 14px;
+}
+
+.oc-rental-tier-rate { font-size: 48px; }
+
+@media (min-width: 640px) {
+  .oc-rental-starting-rate { font-size: 72px; }
+}
+
+@media (max-width: 400px) {
+  .oc-rental-tier-panel,
+  .oc-rental-neighbor-panel { padding-inline: 16px; }
+}
+
+/* Compact private-tour forms. Keep labels and tap targets comfortably sized. */
+.oc-inquiry[name="private-tour"] {
+  padding: 14px;
+}
+
+.oc-inquiry[name="private-tour"] h3 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.oc-inquiry[name="private-tour"] .oc-fields {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 132px), 1fr));
+  gap: 8px 10px;
+}
+
+.oc-inquiry[name="private-tour"] label {
+  min-width: 0;
+  margin-bottom: 6px;
+}
+
+.oc-inquiry[name="private-tour"] input:not([type="hidden"]) {
+  min-width: 0;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 7px 9px;
+}
+
+.oc-inquiry[name="private-tour"] textarea[name="message"] {
+  min-height: 44px;
+  height: 44px;
+  margin-top: 4px;
+  padding: 8px 9px;
+  resize: vertical;
+}
+
+.oc-inquiry[name="private-tour"] p {
+  margin-block: 8px;
+  line-height: 1.45;
+}
+
+.oc-inquiry[name="private-tour"] button {
+  min-height: 44px;
+  padding: 8px 16px;
+}
+
+.oc-inquiry-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--oc-cerulean);
+  border-radius: 8px;
+  background: var(--oc-cerulean);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.oc-inquiry-trigger:hover {
+  filter: brightness(.88);
+}
+
+.oc-inquiry-trigger[hidden] {
+  display: none;
+}
+
+.oc-listing-actions > * {
+  flex: 1 1 140px;
+}
+
+.oc-sale-listing-card {
+  container: sale-listing / inline-size;
+}
+
+.oc-listing-actions-sale {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
+  gap: 8px;
+  padding: 0 20px 20px;
+}
+
+.oc-listing-actions-sale > * {
+  min-width: 0;
+  min-height: 44px;
+  padding-inline: 4px;
+  white-space: nowrap;
+}
+
+.oc-listing-actions-sale > .oc-inquiry-trigger {
+  font-size: 13px;
+}
+
+@container sale-listing (max-width: 410px) {
+  .oc-listing-actions-sale {
+    grid-template-columns: minmax(0, 1fr) clamp(0px, calc(100% - 136px), 170px);
+    gap: 6px;
+    padding-inline: clamp(6px, calc(50cqw - 154px), 20px);
+  }
+
+  .oc-listing-actions-sale > button {
+    padding-inline: 2px;
+  }
+}
+
+@container sale-listing (max-width: 365px) {
+  .oc-listing-actions-sale > a > i {
+    display: none;
+  }
+}
+
+@container sale-listing (max-width: 317px) {
+  .oc-listing-actions-sale {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.oc-inquiry-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(calc(100% - 24px), 480px);
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--oc-line);
+  border-radius: 16px;
+  background: var(--oc-surface);
+  color: #fff;
+}
+
+.oc-inquiry-dialog:has(form[name="private-tour"]) {
+  width: min(calc(100% - 24px), 410px);
+}
+
+.oc-inquiry-dialog::backdrop {
+  background: rgb(0 0 0 / 75%);
+  backdrop-filter: blur(4px);
+}
+
+html:has(.oc-inquiry-dialog[open]) {
+  overflow: hidden;
+}
+
+.oc-inquiry-dialog .oc-inquiry {
+  margin: 0;
+  border: 0;
+}
+
+.oc-inquiry-dialog h3 {
+  min-height: 36px;
+  padding-right: 46px;
+  margin-bottom: 8px;
+  line-height: 1.15;
+}
+
+.oc-inquiry-dialog .oc-inquiry-context {
+  margin-top: 0;
+  color: var(--oc-muted);
+}
+
+.oc-inquiry-close {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--oc-raised);
+  color: var(--oc-white);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.oc-inquiry-trigger:focus-visible,
+.oc-inquiry-close:focus-visible {
+  outline: 2px solid var(--oc-cerulean);
+  outline-offset: 2px;
+}

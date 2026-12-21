@@ -1,0 +1,241 @@
+:root {
+  --oc-black: #000;
+  --oc-white: #fff;
+  --oc-cerulean: #097cab;
+  --oc-surface: #111;
+  --oc-raised: #1c1c1c;
+  --oc-line: #383838;
+  --oc-muted: #c2c2c2;
+  --oc-display: 'Playfair Display', Georgia, serif;
+  --oc-body: 'Montserrat', Arial, sans-serif;
+}
+
+.oc-brand-page {
+  font-family: var(--oc-body);
+}
+
+.oc-brand-page h1,
+.oc-brand-page h2,
+.oc-brand-page h3,
+.oc-brand-page h4 {
+  font-family: var(--oc-display);
+}
+
+.oc-brand-page h1 { font-weight: 900; }
+.oc-brand-page h2 { font-weight: 700; }
+
+.oc-brand-page :focus-visible {
+  outline: 2px solid var(--oc-cerulean);
+  outline-offset: 4px;
+}
+
+.oc-brand-page footer img[alt='Oculus Realty'] {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  opacity: 1;
+  object-fit: contain;
+}
+
+.oc-brand-listing .bg-ocean-card {
+  background: var(--oc-surface);
+  border: 1px solid var(--oc-line);
+  box-shadow: 0 16px 40px -10px rgb(0 0 0 / 65%);
+  transition: border-color .25s ease;
+}
+
+.oc-brand-listing :is(.bg-ocean-card, .gallery-photo-card):hover {
+  border-color: var(--oc-cerulean);
+}
+
+.oc-brand-listing .gallery-photo-card {
+  transition: border-color .25s ease;
+}
+
+.oc-brand-page .oc-price-emphasis {
+  color: var(--oc-white);
+  text-decoration: underline;
+  text-decoration-color: var(--oc-cerulean);
+  text-underline-offset: .18em;
+}
+
+.oc-brand-page :is(a, button).text-brand-accent {
+  color: var(--oc-white);
+  text-decoration: underline;
+  text-decoration-color: var(--oc-cerulean);
+  text-underline-offset: .25em;
+}
+
+.oc-brand-page .oc-tour-button {
+  background: var(--oc-cerulean);
+  color: var(--oc-white);
+  font-weight: 700;
+  transition: filter .2s ease;
+}
+
+.oc-brand-page :is(.oc-tour-button, .bg-brand-accent):is(a, button):hover {
+  color: var(--oc-white);
+  filter: brightness(.88);
+}
+
+.oc-dining-showcase,
+.oc-portfolio-showcase {
+  background: var(--oc-white);
+  color: var(--oc-black);
+}
+
+.oc-portfolio-card {
+  background: var(--oc-white);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 5%);
+  transition: border-color .2s ease;
+}
+
+.oc-portfolio-card:hover { border-color: var(--oc-cerulean); }
+
+.oc-portfolio-showcase :is(.oc-rental-meta, .oc-rental-rates span) { color: #565656; }
+.oc-portfolio-showcase .oc-rental-rates strong { color: var(--oc-black); }
+
+.oc-dining-showcase {
+  padding: 110px 7%;
+  scroll-margin-top: var(--header-offset, 80px);
+}
+
+.oc-dining-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 7%;
+  align-items: center;
+}
+
+.oc-dining-copy h2 {
+  font-family: var(--oc-display);
+  font-weight: 400;
+  font-size: clamp(44px, 4.6vw, 72px);
+  line-height: 1.07;
+  margin: 0 0 24px;
+}
+
+.oc-dining-copy p:not(.oc-dining-eyebrow) {
+  color: rgb(0 0 0 / 78%);
+  line-height: 1.85;
+  max-width: 440px;
+  margin: 0;
+}
+
+.oc-dining-eyebrow {
+  color: var(--oc-cerulean);
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.oc-restaurant-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 12px 0;
+  text-align: center;
+}
+
+.oc-restaurant-logo span {
+  color: var(--oc-cerulean);
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+}
+
+.oc-restaurant-logo:hover span {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.oc-restaurant-logo img {
+  display: block;
+  width: min(100%, 400px);
+  height: auto;
+}
+
+.oc-restaurant-logo-birdie { margin-top: 20px; }
+.oc-restaurant-logo-birdie img { filter: grayscale(1) brightness(1.075); }
+
+@media (max-width: 900px) {
+  .oc-dining-showcase { padding-block: 80px; }
+  .oc-dining-layout { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+}
+
+@media (max-width: 600px) {
+  .oc-dining-showcase { padding: 65px 6%; }
+}
+
+.oc-nautilus-page .dining-logo img {
+  max-width: 255px;
+  height: clamp(104px, 13vw, 135px);
+}
+
+@media (max-width: 540px) {
+  .oc-nautilus-page .dining-logos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.oc-brand-confirmation {
+  min-height: 100vh;
+  margin: 0;
+  padding: clamp(24px, 8vh, 92px) 16px;
+  background: var(--oc-black);
+  color: var(--oc-white);
+}
+
+.oc-brand-confirmation main {
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+@media (min-width: 961px) {
+  .oc-dining-layout > .oc-restaurant-logo {
+    align-self: start;
+    padding-top: 0;
+  }
+  .oc-dining-copy > .oc-restaurant-logo-birdie {
+    justify-self: start;
+    width: min(100%, 400px);
+  }
+}
+
+/* Visually hidden but kept for screen readers and search (photo captions, 12/16). */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Rental "Residence Overview & Details" specs as a bulleted list (12/16). */
+.oc-spec-list {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  column-gap: 2.5rem;
+  row-gap: .55rem;
+  font-size: 14px;
+  line-height: 1.5;
+}
+@media (min-width: 640px) { .oc-spec-list { grid-template-columns: 1fr 1fr; } }
+.oc-spec-list li::marker { color: #097cab; }
+.oc-spec-list li > span:first-child { opacity: .8; }
+
+/* Listing cards: square footage sits beside bed/bath in the heading (12/16). */
+.oc-card-sqft { font-family: var(--oc-body, "Montserrat", Arial, sans-serif); font-size: .72em; font-weight: 600; color: #565656; white-space: nowrap; }

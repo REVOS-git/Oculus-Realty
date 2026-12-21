@@ -1,0 +1,52 @@
+.site-layout-control,
+body:has(.n220-dock) .site-layout-control {
+  position: fixed;
+  inset: 50% auto auto max(12px, env(safe-area-inset-left));
+  transform: translateY(-50%);
+  z-index: 950;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 8px;
+  border: 1px solid #526877;
+  border-radius: 8px;
+  background: #162632;
+  color: white;
+  font: 600 13px/1.4 system-ui, sans-serif;
+}
+.site-layout-control select {
+  background: #263946;
+  color: white;
+  border: 1px solid #697d8d;
+  border-radius: 4px;
+  padding: 5px;
+  font: inherit;
+}
+html.site-layout-override body {
+  display: block;
+  margin: 0;
+  background: #101b24;
+}
+html.site-layout-override body > :not(.site-layout-shell,.site-layout-control,script,style) {
+  display: none !important;
+}
+.site-layout-shell {
+  display: grid;
+  place-items: center;
+  min-height: calc(100svh - 62px);
+}
+.site-layout-screen {
+  overflow: hidden;
+  background: #fff;
+  box-sizing: content-box;
+}
+.site-layout-screen iframe {
+  display: block;
+  border: 0;
+  transform-origin: top left;
+}
+.has-phone-frame .site-layout-screen {
+  border: 8px solid #070a0d;
+  border-radius: 34px;
+  box-shadow: 0 0 0 2px #52606b, 0 16px 38px #03080bb3;
+}

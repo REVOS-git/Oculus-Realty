@@ -1,0 +1,52 @@
+.oc-sale-card-media,
+.oc-sale-explorer-heading {
+  container-type: inline-size;
+}
+
+.oc-sale-card-price {
+  font-size: min(48px, 14cqi);
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.oc-sale-preview-row,
+.tier-selector-btn,
+.oc-sale-explorer-heading {
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.oc-sale-preview-price,
+.oc-sale-neighbor-price,
+.oc-sale-hoa-rate {
+  font-size: 24px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.oc-sale-explorer-price {
+  font-size: min(48px, 14cqi);
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.oc-sale-detail-price {
+  font-size: clamp(42px, 13.75vw, 60px);
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.oc-sale-neighbor-price {
+  display: block;
+  margin-top: 4px;
+}
+
+.oc-sale-neighbor-area {
+  display: block;
+  margin-top: 2px;
+}
+
+@media (min-width: 640px) {
+  .oc-sale-detail-price { font-size: clamp(64px, 13.5vw, 96px); }
+  .oc-sale-explorer-price { font-size: min(60px, 14cqi); }
+}

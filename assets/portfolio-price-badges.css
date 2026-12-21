@@ -1,0 +1,21 @@
+#portfolio-grid .oc-listing-media {
+  container-type: inline-size;
+}
+
+#portfolio-grid .oc-sale-card-price,
+#portfolio-grid .oc-rental-price-badge {
+  padding: 3px 9px;
+}
+
+#portfolio-grid .oc-sale-card-price {
+  font-size: min(36px, 10.5cqi);
+}
+
+#portfolio-grid .oc-rental-price-badge {
+  font-size: min(36px, 12cqi);
+  border-radius: 12px;
+}
+
+#portfolio-grid .oc-rental-badge-period {
+  font-size: .5833em;
+}

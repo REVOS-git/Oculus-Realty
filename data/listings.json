@@ -1,0 +1,1573 @@
+[
+  {
+    "id": "n-1001",
+    "slug": "n-1001",
+    "url": "https://oculus-realty.com/listing/n-1001-buy/",
+    "title": "North Tower Residence 1001",
+    "tower": "North Tower",
+    "floor": 10,
+    "price": "$2,955,000",
+    "priceNum": 2955000,
+    "beds": 3,
+    "baths": "3.5",
+    "den": true,
+    "sqft_air": 2140,
+    "sqft_terrace": 728,
+    "sqft_total": 2868,
+    "exposure": "Northeast · Intracoastal & Atlantic Ocean",
+    "agent": "Kate Haueisen",
+    "agentRole": "Broker of Record & VP of Sales",
+    "agentImg": "assets/kate-1.webp",
+    "agentPhone": "(646) 342-8410",
+    "agentEmail": "kate@oculus-realty.com",
+    "description": "Brand new Nautilus 220 Residence 1001 spans more than 2,800 total square feet, offering three bedrooms, three and a half bathrooms, a den, and terrace access from every room. Expansive floor-to-ceiling windows frame breathtaking views of the Intracoastal Waterway and Atlantic Ocean, creating a seamless connection to the surrounding coastal beauty. Beautifully appointed floor plan with 10-ft ceilings, full Miele appliance package, waterfall quartz kitchen island, and large primary ensuite with water views. Enjoy world-class amenities, a private wellness center, resort-style pools, and waterfront dining at SeaHawk Prime by David Burke.",
+    "remote_photos": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL8568.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL8598.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL8743.webp",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/listings/curated/n-1001/JJL8568.webp",
+      "assets/listings/curated/n-1001/JJL8598.webp",
+      "assets/listings/curated/n-1001/JJL8743.webp",
+      "assets/listings/curated/n-1001/walkthrough-dining.jpg",
+      "assets/listings/curated/n-1001/walkthrough-bathroom.jpg",
+      "assets/listings/curated/n-1001/walkthrough-bedroom.jpg",
+      "assets/property-media/exterior-01.jpg",
+      "assets/property-media/exterior-04.jpg",
+      "assets/property-media/exterior-13.jpg"
+    ],
+    "featured_image": "assets/listings/curated/n-1001/JJL8568.webp",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-043-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL8743.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL8568.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Sky-Suite-6.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-027-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Resort-Pool-007-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Fitness-036-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Restaurants-BSX04544-1.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/listings/curated/n-1001/JJL8568.webp",
+        "caption": "Living room",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL8568.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1001/JJL8598.webp",
+        "caption": "Kitchen",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL8598.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1001/JJL8743.webp",
+        "caption": "Terrace",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL8743.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1001/walkthrough-dining.jpg",
+        "caption": "Dining area · from the residence walkthrough",
+        "kind": "still",
+        "source": "assets/tours/residence-1001.mp4",
+        "source_file": "Videos/Residence Tours/Nautilus 220 Tour of Residence 1001.mp4",
+        "time_seconds": 34.35
+      },
+      {
+        "local": "assets/listings/curated/n-1001/walkthrough-bathroom.jpg",
+        "caption": "Bathroom with freestanding tub · from the residence walkthrough",
+        "kind": "still",
+        "source": "assets/tours/residence-1001.mp4",
+        "source_file": "Videos/Residence Tours/Nautilus 220 Tour of Residence 1001.mp4",
+        "time_seconds": 39.25
+      },
+      {
+        "local": "assets/listings/curated/n-1001/walkthrough-bedroom.jpg",
+        "caption": "Bedroom and windows · from the residence walkthrough",
+        "kind": "still",
+        "source": "assets/tours/residence-1001.mp4",
+        "source_file": "Videos/Residence Tours/Nautilus 220 Tour of Residence 1001.mp4",
+        "time_seconds": 41.6
+      },
+      {
+        "local": "assets/property-media/exterior-01.jpg",
+        "caption": "Nautilus 220 and Lake Park Harbor",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/001-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-04.jpg",
+        "caption": "Nautilus 220 pool and gardens",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/007-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-13.jpg",
+        "caption": "Nautilus 220 at sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/036-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "residence_video": "assets/tours/residence-1001.mp4",
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-01.jpg",
+        "caption": "Nautilus 220 and Lake Park Harbor",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/001-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-04.jpg",
+        "caption": "Nautilus 220 pool and gardens",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/007-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-13.jpg",
+        "caption": "Nautilus 220 at sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/036-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/waterfront.mp4",
+      "caption": "Nautilus 220 waterfront aerials",
+      "poster": "assets/property-media/exterior-11.jpg",
+      "source_file": "Videos/Living Proof Photography/July 2026/nautilus_220 (2160p).mp4"
+    },
+    "listedOnSite": true
+  },
+  {
+    "id": "n-1609",
+    "slug": "n-1609",
+    "url": "https://oculus-realty.com/listing/n-1609/",
+    "title": "North Tower Residence 1609",
+    "tower": "North Tower",
+    "floor": 16,
+    "price": "$1,480,000",
+    "priceNum": 1480000,
+    "beds": 2,
+    "baths": "2.5",
+    "den": false,
+    "sqft_air": 1680,
+    "sqft_terrace": 420,
+    "sqft_total": 2100,
+    "exposure": "North · Marina Basin & Intracoastal",
+    "agent": "William Vincent Tomé",
+    "agentRole": "Sales Associate",
+    "agentImg": "assets/william-tome.webp",
+    "agentPhone": "917-574-3537",
+    "agentEmail": "william@oculus-realty.com",
+    "description": "High-elevation two-bedroom residence featuring an open-concept flow, expansive terrace with panoramic marina basin views, custom European kitchen cabinetry, and premium Miele appliances. The residence also offers access to a private Singer Island beach club.",
+    "remote_photos": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2399-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2409-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2414-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2455-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2479-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2500-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2514-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2525-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2535-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2555-3.webp",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/listings/curated/n-1609/JJL2399-2.webp",
+      "assets/listings/curated/n-1609/JJL2409-1.webp",
+      "assets/listings/curated/n-1609/JJL2414-2.webp",
+      "assets/listings/curated/n-1609/JJL2455-2.webp",
+      "assets/listings/curated/n-1609/JJL2479-1.webp",
+      "assets/listings/curated/n-1609/JJL2500-2.webp",
+      "assets/listings/curated/n-1609/JJL2514-2.webp",
+      "assets/listings/curated/n-1609/JJL2525-2.webp",
+      "assets/listings/curated/n-1609/JJL2535-2.webp",
+      "assets/listings/curated/n-1609/JJL2555-3.webp",
+      "assets/property-media/exterior-03.jpg",
+      "assets/property-media/exterior-05.jpg",
+      "assets/property-media/exterior-15.jpg"
+    ],
+    "featured_image": "assets/listings/curated/n-1609/JJL2399-2.webp",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2500-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2514-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2535-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2414-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2525-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2479-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2455-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2409-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2555-3.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2399-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/A.05.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/listings/curated/n-1609/JJL2399-2.webp",
+        "caption": "Kitchen and living area",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2399-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1609/JJL2409-1.webp",
+        "caption": "Kitchen",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2409-1.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1609/JJL2414-2.webp",
+        "caption": "Dining area",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2414-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1609/JJL2455-2.webp",
+        "caption": "Bedroom",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2455-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1609/JJL2479-1.webp",
+        "caption": "Bathroom",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2479-1.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1609/JJL2500-2.webp",
+        "caption": "Terrace",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2500-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1609/JJL2514-2.webp",
+        "caption": "Waterfront outlook",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2514-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1609/JJL2525-2.webp",
+        "caption": "Bedroom",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2525-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1609/JJL2535-2.webp",
+        "caption": "Window view",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2535-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1609/JJL2555-3.webp",
+        "caption": "Bathroom",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL2555-3.webp"
+      },
+      {
+        "local": "assets/property-media/exterior-03.jpg",
+        "caption": "Aerial of the Nautilus 220 waterfront grounds",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/004-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-05.jpg",
+        "caption": "Rooftop pool and the waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/011-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-15.jpg",
+        "caption": "Sunset over the Nautilus 220 waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/045-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-03.jpg",
+        "caption": "Aerial of the Nautilus 220 waterfront grounds",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/004-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-05.jpg",
+        "caption": "Rooftop pool and the waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/011-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-15.jpg",
+        "caption": "Sunset over the Nautilus 220 waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/045-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/pool.mp4",
+      "caption": "Nautilus 220 outdoor amenities",
+      "poster": "assets/property-media/exterior-07.jpg",
+      "source_file": "Videos/Living Proof Photography/February 2026/nautilus_220_amenities_horizontal (2160p).mp4"
+    },
+    "listedOnSite": true
+  },
+  {
+    "id": "n-2111",
+    "slug": "n-2111",
+    "url": "https://oculus-realty.com/listing/n-2111/",
+    "title": "North Tower Residence 2111 · 3 beds / 3.5 baths",
+    "tower": "North Tower",
+    "floor": 21,
+    "price": "$4,150,000",
+    "priceNum": 4150000,
+    "beds": 3,
+    "baths": "3.5",
+    "den": true,
+    "sqft_air": 3120,
+    "sqft_terrace": 840,
+    "sqft_total": 3960,
+    "exposure": "East · Panoramic Atlantic Ocean Horizon",
+    "agent": "Kate Haueisen",
+    "agentRole": "Broker of Record & VP of Sales",
+    "agentImg": "assets/kate-1.webp",
+    "agentPhone": "(646) 342-8410",
+    "agentEmail": "kate@oculus-realty.com",
+    "description": "Residence 2111 on Floor 21 offering 3,960 total square feet of ultra-luxury coastal living. Includes 12-ft finished ceilings, private elevator vestibule, wraparound oceanfront terrace, and custom Wolf chef package.",
+    "remote_photos": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9098-3.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9018.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9028.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9193-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9218-2.webp",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/listings/curated/n-2111/JJL9098-3.webp",
+      "assets/listings/curated/n-2111/JJL9018.webp",
+      "assets/listings/curated/n-2111/JJL9028.webp",
+      "assets/listings/curated/n-2111/JJL9193-2.webp",
+      "assets/listings/curated/n-2111/JJL9218-2.webp",
+      "assets/listings/curated/n-2111/walkthrough-kitchen.jpg",
+      "assets/listings/curated/n-2111/walkthrough-vanity.jpg",
+      "assets/listings/curated/n-2111/walkthrough-tub.jpg",
+      "assets/property-media/exterior-08.jpg",
+      "assets/property-media/exterior-06.jpg",
+      "assets/property-media/exterior-16.jpg"
+    ],
+    "featured_image": "assets/listings/curated/n-2111/JJL9098-3.webp",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9098-3.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9018.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9028.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9193-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9218-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-043-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Sky-Suite-6.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Lobby-002-220LakeShoreDrive-LakePark-FL-33403-FULL-1.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/listings/curated/n-2111/JJL9098-3.webp",
+        "caption": "Terrace",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9098-3.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-2111/JJL9018.webp",
+        "caption": "Living room",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9018.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-2111/JJL9028.webp",
+        "caption": "Living room",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9028.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-2111/JJL9193-2.webp",
+        "caption": "Dining area",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9193-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-2111/JJL9218-2.webp",
+        "caption": "Bedroom",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL9218-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-2111/walkthrough-kitchen.jpg",
+        "caption": "Kitchen and appliances · from the residence walkthrough",
+        "kind": "still",
+        "source_file": "Videos/Residence Tours/Nautilus 220 - Tour of Residence 2111.mp4",
+        "source": "assets/tours/residence-2111.mp4",
+        "time_seconds": 11
+      },
+      {
+        "local": "assets/listings/curated/n-2111/walkthrough-vanity.jpg",
+        "caption": "Bathroom vanity · from the residence walkthrough",
+        "kind": "still",
+        "source_file": "Videos/Residence Tours/Nautilus 220 - Tour of Residence 2111.mp4",
+        "source": "assets/tours/residence-2111.mp4",
+        "time_seconds": 25
+      },
+      {
+        "local": "assets/listings/curated/n-2111/walkthrough-tub.jpg",
+        "caption": "Freestanding soaking tub · from the residence walkthrough",
+        "kind": "still",
+        "source_file": "Videos/Residence Tours/Nautilus 220 - Tour of Residence 2111.mp4",
+        "source": "assets/tours/residence-2111.mp4",
+        "time_seconds": 33
+      },
+      {
+        "local": "assets/property-media/exterior-08.jpg",
+        "caption": "Nautilus 220 from across the water",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/015-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-06.jpg",
+        "caption": "Aerial of Nautilus 220 and the surrounding waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/012-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-16.jpg",
+        "caption": "Nautilus 220 grounds and towers after sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/049-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "residence_video": "assets/tours/residence-2111.mp4",
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-08.jpg",
+        "caption": "Nautilus 220 from across the water",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/015-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-06.jpg",
+        "caption": "Aerial of Nautilus 220 and the surrounding waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/012-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-16.jpg",
+        "caption": "Nautilus 220 grounds and towers after sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/049-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/sunset.mp4",
+      "caption": "Nautilus 220 at sunset",
+      "poster": "assets/property-media/exterior-15.jpg",
+      "source_file": "Videos/Living Proof Photography/July 2026/nautilus_220 (2160p).mp4"
+    },
+    "listedOnSite": true
+  },
+  {
+    "id": "h-303",
+    "slug": "h-303",
+    "url": "https://oculus-realty.com/listing/h-303/",
+    "title": "Harborside Villa 303",
+    "tower": "Harborside",
+    "floor": 3,
+    "price": "$1,995,000",
+    "priceNum": 1995000,
+    "beds": 2,
+    "baths": "2.5",
+    "den": true,
+    "sqft_air": 2040,
+    "sqft_terrace": 620,
+    "sqft_total": 2660,
+    "exposure": "Direct Lake Park Harbor Marina View",
+    "agent": "Raymond Hawkins",
+    "agentRole": "Sales Associate",
+    "agentImg": "assets/raymond-hawkins.webp",
+    "agentPhone": "(561) 867-9795",
+    "agentEmail": "raymond@oculus-realty.com",
+    "description": "Intimate Harborside living overlooking Lake Park Harbor. Expanded outdoor lanai terrace, dedicated office den, and effortless walking access to the marina promenade.",
+    "remote_photos": [
+      "",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/N220_Unit-L_Cam007_Terrace_e.webp",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/property-media/exterior-11.jpg",
+      "assets/listings/curated/h-303/N220_Unit-L_Cam007_Terrace_e.webp",
+      "assets/listings/curated/h-303/plan-rendering-1.jpg",
+      "assets/listings/curated/h-303/plan-rendering-2.jpg",
+      "assets/listings/curated/h-303/plan-rendering-3.jpg",
+      "assets/property-media/exterior-10.jpg",
+      "assets/property-media/exterior-07.jpg",
+      "assets/property-media/exterior-17.jpg"
+    ],
+    "featured_image": "assets/listings/curated/h-303/N220_Unit-L_Cam007_Terrace_e.webp",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-021-220LakeShoreDrive-LakePark-FL-33403-SMALL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/N220_Unit-L_Cam007_Terrace_e.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL1345.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Restaurants-BSX04544-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Resort-Pool-007-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-027-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Fitness-036-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Lobby-002-220LakeShoreDrive-LakePark-FL-33403-FULL-1.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/property-media/exterior-11.jpg",
+        "caption": "Aerial of the waterfront towers",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/027-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/listings/curated/h-303/N220_Unit-L_Cam007_Terrace_e.webp",
+        "caption": "Terrace · floor plan rendering",
+        "kind": "rendering",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/N220_Unit-L_Cam007_Terrace_e.webp"
+      },
+      {
+        "local": "assets/listings/curated/h-303/plan-rendering-1.jpg",
+        "caption": "Kitchen · L floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/Harborside/L/N220_Unit L_Cam002_Kitchen_e.jpg",
+        "floor_plan": "L"
+      },
+      {
+        "local": "assets/listings/curated/h-303/plan-rendering-2.jpg",
+        "caption": "Living room · L floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/Harborside/L/N220_Unit L_Cam005_Living Room_e.jpg",
+        "floor_plan": "L"
+      },
+      {
+        "local": "assets/listings/curated/h-303/plan-rendering-3.jpg",
+        "caption": "Bedroom · L floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/Harborside/L/N220_Unit L_Cam006_Bedroom_e.jpg",
+        "floor_plan": "L"
+      },
+      {
+        "local": "assets/property-media/exterior-10.jpg",
+        "caption": "Nautilus 220 and the Intracoastal Waterway",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/025-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-07.jpg",
+        "caption": "Resort pool and gardens from above",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/014-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-17.jpg",
+        "caption": "Pool deck and gardens after dark",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/050-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-10.jpg",
+        "caption": "Nautilus 220 and the Intracoastal Waterway",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/025-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-07.jpg",
+        "caption": "Resort pool and gardens from above",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/014-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-17.jpg",
+        "caption": "Pool deck and gardens after dark",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/050-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/waterfront.mp4",
+      "caption": "Nautilus 220 waterfront aerials",
+      "poster": "assets/property-media/exterior-11.jpg",
+      "source_file": "Videos/Living Proof Photography/July 2026/nautilus_220 (2160p).mp4"
+    },
+    "listedOnSite": true
+  },
+  {
+    "id": "s-1412",
+    "slug": "s-1412",
+    "url": "https://oculus-realty.com/listing/s-1412/",
+    "title": "South Tower Residence 1412",
+    "tower": "South Tower",
+    "floor": 14,
+    "price": "$4,395,000",
+    "priceNum": 4395000,
+    "beds": 3,
+    "baths": "3.5",
+    "den": true,
+    "sqft_air": 3280,
+    "sqft_terrace": 880,
+    "sqft_total": 4160,
+    "exposure": "Southeast · Panoramic Lake Worth Inlet & Atlantic Ocean",
+    "agent": "William Vincent Tomé",
+    "agentRole": "Sales Associate",
+    "agentImg": "assets/william-tome.webp",
+    "agentPhone": "917-574-3537",
+    "agentEmail": "william@oculus-realty.com",
+    "description": "Grand South Tower corner residence offering over 4,100 total square feet with majestic southeast vistas of the Lake Worth Inlet and Palm Beach skyline. Custom designer Italian kitchen, dual primary closets, and extensive covered terrace.",
+    "remote_photos": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL1355.webp",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/listings/curated/s-1412/JJL1355.webp",
+      "assets/listings/curated/s-1412/walkthrough-12.jpg",
+      "assets/listings/curated/s-1412/walkthrough-dining.jpg",
+      "assets/listings/curated/s-1412/walkthrough-kitchen.jpg",
+      "assets/listings/curated/s-1412/walkthrough-bedroom.jpg",
+      "assets/listings/curated/s-1412/walkthrough-laundry.jpg",
+      "assets/property-media/exterior-11.jpg",
+      "assets/property-media/exterior-09.jpg",
+      "assets/property-media/exterior-18.jpg"
+    ],
+    "featured_image": "assets/listings/curated/s-1412/JJL1355.webp",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL1345.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/JJL1355.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-027-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Resort-Pool-007-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Fitness-036-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Restaurants-BSX04544-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Lobby-002-220LakeShoreDrive-LakePark-FL-33403-FULL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Sky-Suite-6.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/listings/curated/s-1412/JJL1355.webp",
+        "caption": "Terrace",
+        "kind": "photo",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/JJL1355.webp"
+      },
+      {
+        "local": "assets/listings/curated/s-1412/walkthrough-12.jpg",
+        "caption": "Living room · from the residence walkthrough",
+        "kind": "still",
+        "source": "assets/tours/residence-1412.mp4",
+        "time_seconds": 12
+      },
+      {
+        "local": "assets/listings/curated/s-1412/walkthrough-dining.jpg",
+        "caption": "Dining area · from the residence walkthrough",
+        "kind": "still",
+        "source_file": "Videos/Residence Tours/Nautilus 220 - Tour of Residence 1412.mp4",
+        "source": "assets/tours/residence-1412.mp4",
+        "time_seconds": 11
+      },
+      {
+        "local": "assets/listings/curated/s-1412/walkthrough-kitchen.jpg",
+        "caption": "Kitchen and dining area · from the residence walkthrough",
+        "kind": "still",
+        "source_file": "Videos/Residence Tours/Nautilus 220 - Tour of Residence 1412.mp4",
+        "source": "assets/tours/residence-1412.mp4",
+        "time_seconds": 15
+      },
+      {
+        "local": "assets/listings/curated/s-1412/walkthrough-bedroom.jpg",
+        "caption": "Bedroom · from the residence walkthrough",
+        "kind": "still",
+        "source_file": "Videos/Residence Tours/Nautilus 220 - Tour of Residence 1412.mp4",
+        "source": "assets/tours/residence-1412.mp4",
+        "time_seconds": 23
+      },
+      {
+        "local": "assets/listings/curated/s-1412/walkthrough-laundry.jpg",
+        "caption": "Laundry area · from the residence walkthrough",
+        "kind": "still",
+        "source_file": "Videos/Residence Tours/Nautilus 220 - Tour of Residence 1412.mp4",
+        "source": "assets/tours/residence-1412.mp4",
+        "time_seconds": 35
+      },
+      {
+        "local": "assets/property-media/exterior-11.jpg",
+        "caption": "Aerial of the waterfront towers",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/027-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-09.jpg",
+        "caption": "Rooftop lap pool from above",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/018-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-18.jpg",
+        "caption": "Rooftop pool at sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/053-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "residence_video": "assets/tours/residence-1412.mp4",
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-11.jpg",
+        "caption": "Aerial of the waterfront towers",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/027-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-09.jpg",
+        "caption": "Rooftop lap pool from above",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/018-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-18.jpg",
+        "caption": "Rooftop pool at sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/053-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/pool.mp4",
+      "caption": "Nautilus 220 outdoor amenities",
+      "poster": "assets/property-media/exterior-07.jpg",
+      "source_file": "Videos/Living Proof Photography/February 2026/nautilus_220_amenities_horizontal (2160p).mp4"
+    },
+    "listedOnSite": true
+  },
+  {
+    "id": "n-1911",
+    "slug": "n-1911",
+    "url": "https://oculus-realty.com/listing/n-1911/",
+    "title": "North Tower Residence 1911",
+    "tower": "North Tower",
+    "floor": 19,
+    "price": "$2,195,000",
+    "priceNum": 2195000,
+    "beds": 2,
+    "baths": "1.5",
+    "den": false,
+    "sqft_air": 1820,
+    "sqft_terrace": 380,
+    "sqft_total": 2200,
+    "exposure": "East · Direct Ocean Horizon & Morning Sun",
+    "agent": "Vera Saveljic",
+    "agentRole": "Sales Associate",
+    "agentImg": "assets/new-vera-1.webp",
+    "agentPhone": "(561) 867-9795",
+    "agentEmail": "vera@oculus-realty.com",
+    "description": "High-floor east-facing residence bathed in natural light. Features continuous porcelain flooring, motorized hurricane impact glass sliders, spa bath, and a private lanai overlooking the water.",
+    "remote_photos": [
+      "",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/N220_Unit-A.06_Cam007_Terrace-2.webp",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/property-media/exterior-01.jpg",
+      "assets/listings/curated/n-1911/N220_Unit-A.06_Cam007_Terrace-2.webp",
+      "assets/listings/curated/n-1911/plan-rendering-1.jpg",
+      "assets/listings/curated/n-1911/plan-rendering-2.jpg",
+      "assets/property-media/exterior-12.jpg",
+      "assets/property-media/exterior-04.jpg",
+      "assets/property-media/exterior-13.jpg"
+    ],
+    "featured_image": "assets/listings/curated/n-1911/N220_Unit-A.06_Cam007_Terrace-2.webp",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-021-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/N220_Unit-A.06_Cam007_Terrace-2.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Resort-Pool-007-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Fitness-036-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-027-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Restaurants-BSX04544-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Lobby-002-220LakeShoreDrive-LakePark-FL-33403-FULL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Sky-Suite-6.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/property-media/exterior-01.jpg",
+        "caption": "Nautilus 220 and Lake Park Harbor",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/001-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/listings/curated/n-1911/N220_Unit-A.06_Cam007_Terrace-2.webp",
+        "caption": "Terrace · floor plan rendering",
+        "kind": "rendering",
+        "source": "https://oculus-realty.com/wp-content/uploads/2026/04/N220_Unit-A.06_Cam007_Terrace-2.webp"
+      },
+      {
+        "local": "assets/listings/curated/n-1911/plan-rendering-1.jpg",
+        "caption": "Cutaway layout · A.06 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/A.06/N220_Unit A.06_Cam003_Section.jpg",
+        "floor_plan": "A.06"
+      },
+      {
+        "local": "assets/listings/curated/n-1911/plan-rendering-2.jpg",
+        "caption": "Bedroom · A.06 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/A.06/N220_Unit A.06_Cam005_Master Bedroom001.jpg",
+        "floor_plan": "A.06"
+      },
+      {
+        "local": "assets/property-media/exterior-12.jpg",
+        "caption": "Intracoastal waterfront aerial",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/029-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-04.jpg",
+        "caption": "Nautilus 220 pool and gardens",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/007-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-13.jpg",
+        "caption": "Nautilus 220 at sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/036-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-12.jpg",
+        "caption": "Intracoastal waterfront aerial",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/029-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-04.jpg",
+        "caption": "Nautilus 220 pool and gardens",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/007-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-13.jpg",
+        "caption": "Nautilus 220 at sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/036-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/sunset.mp4",
+      "caption": "Nautilus 220 at sunset",
+      "poster": "assets/property-media/exterior-15.jpg",
+      "source_file": "Videos/Living Proof Photography/July 2026/nautilus_220 (2160p).mp4"
+    },
+    "listedOnSite": true
+  },
+  {
+    "id": "n-1111",
+    "slug": "n-1111",
+    "url": "https://oculus-realty.com/listing/n-1111/",
+    "title": "North Tower Residence 1111",
+    "tower": "North Tower",
+    "floor": 11,
+    "price": "$1,550,000",
+    "priceNum": 1550000,
+    "beds": 2,
+    "baths": "2.5",
+    "den": false,
+    "sqft_air": 1710,
+    "sqft_terrace": 360,
+    "sqft_total": 2070,
+    "exposure": "East · Marina Basin Sunrise",
+    "agent": "Kate Haueisen",
+    "agentRole": "Broker of Record & VP of Sales",
+    "agentImg": "assets/kate-1.webp",
+    "agentPhone": "(646) 342-8410",
+    "agentEmail": "kate@oculus-realty.com",
+    "description": "Mid-tower two-bedroom residence offering serene marina mast line views and morning sunrise. Complete with Sub-Zero and Wolf appliances, waterfall quartz island, and spacious walk-in closets.",
+    "remote_photos": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/property-media/exterior-08.jpg",
+      "assets/listings/curated/n-1111/plan-rendering-1.jpg",
+      "assets/listings/curated/n-1111/plan-rendering-2.jpg",
+      "assets/listings/curated/n-1111/plan-rendering-3.jpg",
+      "assets/property-media/exterior-14.jpg",
+      "assets/property-media/exterior-05.jpg",
+      "assets/property-media/exterior-15.jpg"
+    ],
+    "featured_image": "assets/listings/curated/n-1111/plan-rendering-1.jpg",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-012-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Resort-Pool-007-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Lobby-002-220LakeShoreDrive-LakePark-FL-33403-FULL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-027-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Fitness-036-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Restaurants-BSX04544-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Sky-Suite-6.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-001-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/property-media/exterior-08.jpg",
+        "caption": "Nautilus 220 from across the water",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/015-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/listings/curated/n-1111/plan-rendering-1.jpg",
+        "caption": "Kitchen · A.06 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/A.06/N220_Unit A.06_Cam001_Kitchen.jpg",
+        "floor_plan": "A.06"
+      },
+      {
+        "local": "assets/listings/curated/n-1111/plan-rendering-2.jpg",
+        "caption": "Dining area · A.06 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/A.06/N220_Unit A.06_Cam002_Dining.jpg",
+        "floor_plan": "A.06"
+      },
+      {
+        "local": "assets/listings/curated/n-1111/plan-rendering-3.jpg",
+        "caption": "Living room · A.06 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/A.06/N220_Unit A.06_Cam004_Living Room.jpg",
+        "floor_plan": "A.06"
+      },
+      {
+        "local": "assets/property-media/exterior-14.jpg",
+        "caption": "Nautilus 220 towers at dusk",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/043-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-05.jpg",
+        "caption": "Rooftop pool and the waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/011-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-15.jpg",
+        "caption": "Sunset over the Nautilus 220 waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/045-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-14.jpg",
+        "caption": "Nautilus 220 towers at dusk",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/043-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-05.jpg",
+        "caption": "Rooftop pool and the waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/011-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-15.jpg",
+        "caption": "Sunset over the Nautilus 220 waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/045-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/waterfront.mp4",
+      "caption": "Nautilus 220 waterfront aerials",
+      "poster": "assets/property-media/exterior-11.jpg",
+      "source_file": "Videos/Living Proof Photography/July 2026/nautilus_220 (2160p).mp4"
+    },
+    "listedOnSite": true
+  },
+  {
+    "id": "s-1202",
+    "slug": "s-1202",
+    "url": "https://oculus-realty.com/listing/s-1202/",
+    "title": "South Tower Residence 1202",
+    "tower": "South Tower",
+    "floor": 12,
+    "price": "$2,095,000",
+    "priceNum": 2095000,
+    "beds": 2,
+    "baths": "2.5",
+    "den": false,
+    "sqft_air": 1940,
+    "sqft_terrace": 440,
+    "sqft_total": 2380,
+    "exposure": "South · Intracoastal & Palm Beach City Lights",
+    "agent": "Raymond Hawkins",
+    "agentRole": "Sales Associate",
+    "agentImg": "assets/raymond-hawkins.webp",
+    "agentPhone": "(561) 867-9795",
+    "agentEmail": "raymond@oculus-realty.com",
+    "description": "South-facing luxury condominium residence with panoramic water views extending toward Palm Beach. Includes 10-ft ceilings, designer finishes, wine cooler, and expansive private terrace.",
+    "remote_photos": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/property-media/exterior-12.jpg",
+      "assets/listings/curated/s-1202/plan-rendering-1.jpg",
+      "assets/listings/curated/s-1202/plan-rendering-2.jpg",
+      "assets/listings/curated/s-1202/plan-rendering-3.jpg",
+      "assets/listings/curated/s-1202/plan-rendering-4.jpg",
+      "assets/property-media/exterior-01.jpg",
+      "assets/property-media/exterior-06.jpg",
+      "assets/property-media/exterior-16.jpg"
+    ],
+    "featured_image": "assets/listings/curated/s-1202/plan-rendering-1.jpg",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-027-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-021-220LakeShoreDrive-LakePark-FL-33403-SMALL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Fitness-036-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Resort-Pool-007-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Restaurants-BSX04544-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Lobby-002-220LakeShoreDrive-LakePark-FL-33403-FULL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Sky-Suite-6.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-001-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/property-media/exterior-12.jpg",
+        "caption": "Intracoastal waterfront aerial",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/029-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/listings/curated/s-1202/plan-rendering-1.jpg",
+        "caption": "Kitchen · E floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/South Tower/E/N220_Unit E_Cam001_Kitchen_e.jpg",
+        "floor_plan": "E"
+      },
+      {
+        "local": "assets/listings/curated/s-1202/plan-rendering-2.jpg",
+        "caption": "Dining area · E floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/South Tower/E/N220_Unit E_Cam002_Dining_e.jpg",
+        "floor_plan": "E"
+      },
+      {
+        "local": "assets/listings/curated/s-1202/plan-rendering-3.jpg",
+        "caption": "Living room · E floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/South Tower/E/N220_Unit E_Cam004_Living Room_e.jpg",
+        "floor_plan": "E"
+      },
+      {
+        "local": "assets/listings/curated/s-1202/plan-rendering-4.jpg",
+        "caption": "Bedroom · E floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/South Tower/E/N220_Unit E_Cam005_Master Bedroom_e.jpg",
+        "floor_plan": "E"
+      },
+      {
+        "local": "assets/property-media/exterior-01.jpg",
+        "caption": "Nautilus 220 and Lake Park Harbor",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/001-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-06.jpg",
+        "caption": "Aerial of Nautilus 220 and the surrounding waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/012-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-16.jpg",
+        "caption": "Nautilus 220 grounds and towers after sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/049-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-01.jpg",
+        "caption": "Nautilus 220 and Lake Park Harbor",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/001-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-06.jpg",
+        "caption": "Aerial of Nautilus 220 and the surrounding waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/012-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-16.jpg",
+        "caption": "Nautilus 220 grounds and towers after sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/049-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/pool.mp4",
+      "caption": "Nautilus 220 outdoor amenities",
+      "poster": "assets/property-media/exterior-07.jpg",
+      "source_file": "Videos/Living Proof Photography/February 2026/nautilus_220_amenities_horizontal (2160p).mp4"
+    },
+    "interior_media": "floor_plan_renderings",
+    "floor_plan_reference": {
+      "code": "E",
+      "source_file": "Sales Team/Nautilus 220 - Buyer Communications/Nautilus 220 Prospectus/Nautilus 220 - Prospectus.pdf",
+      "page": 252
+    },
+    "gallery_note": "These interior images are architectural renderings of Plan E. Contact Oculus Realty for current residence photos.",
+    "listedOnSite": true
+  },
+  {
+    "id": "n-1207",
+    "slug": "n-1207",
+    "url": "https://oculus-realty.com/listing/n-1207/",
+    "title": "North Tower Residence 1207",
+    "tower": "North Tower",
+    "floor": 12,
+    "price": "$2,145,000",
+    "priceNum": 2145000,
+    "beds": 2,
+    "baths": "2.5",
+    "den": false,
+    "sqft_air": 1980,
+    "sqft_terrace": 450,
+    "sqft_total": 2430,
+    "exposure": "Southeast · Harbor Marina & Ocean Horizon",
+    "agent": "Vera Saveljic",
+    "agentRole": "Sales Associate",
+    "agentImg": "assets/new-vera-1.webp",
+    "agentPhone": "(561) 867-9795",
+    "agentEmail": "vera@oculus-realty.com",
+    "description": "Prime southeast corner orientation capturing sunrises and marina activity. Custom Italian cabinetry, quartz surfaces, spa bathroom with freestanding soaking tub, and smart home automation infrastructure.",
+    "remote_photos": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/property-media/exterior-16.jpg",
+      "assets/listings/curated/n-1207/plan-rendering-1.jpg",
+      "assets/listings/curated/n-1207/plan-rendering-2.jpg",
+      "assets/listings/curated/n-1207/plan-rendering-3.jpg"
+    ],
+    "featured_image": "assets/property-media/exterior-16.jpg",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-043-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/027-220LakeShoreDrive-LakePark-FL-33403-SMALL-scaled.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Resort-Pool-007-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Restaurants-BSX04544-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-027-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Fitness-036-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Lobby-002-220LakeShoreDrive-LakePark-FL-33403-FULL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Sky-Suite-6.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/property-media/exterior-16.jpg",
+        "caption": "Nautilus 220 grounds and towers after sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/049-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/listings/curated/n-1207/plan-rendering-1.jpg",
+        "caption": "Living area · standard D floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/D/N220_Unit D_Living002_e.jpg",
+        "floor_plan": "D"
+      },
+      {
+        "local": "assets/listings/curated/n-1207/plan-rendering-2.jpg",
+        "caption": "Living room · standard D floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/D/N220_Unit D_Living_e.jpg",
+        "floor_plan": "D"
+      },
+      {
+        "local": "assets/listings/curated/n-1207/plan-rendering-3.jpg",
+        "caption": "Bedroom · standard D floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/D/N220_Unit D_Masterbedroom_e.jpg",
+        "floor_plan": "D"
+      }
+    ],
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-03.jpg",
+        "caption": "Aerial of the Nautilus 220 waterfront grounds",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/004-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-07.jpg",
+        "caption": "Resort pool and gardens from above",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/014-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-17.jpg",
+        "caption": "Pool deck and gardens after dark",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/050-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/sunset.mp4",
+      "caption": "Nautilus 220 at sunset",
+      "poster": "assets/property-media/exterior-15.jpg",
+      "source_file": "Videos/Living Proof Photography/July 2026/nautilus_220 (2160p).mp4"
+    },
+    "interior_media": "floor_plan_renderings",
+    "floor_plan_reference": {
+      "code": "D",
+      "source_file": "Sales Team/Nautilus 220 - Buyer Communications/Nautilus 220 Prospectus/Nautilus 220 - Prospectus.pdf",
+      "page": 252
+    },
+    "gallery_note": "These renderings illustrate the standard Plan D layout. N-1207 has an expanded floor plan.",
+    "listedOnSite": false
+  },
+  {
+    "id": "s-908",
+    "slug": "s-908",
+    "url": "https://oculus-realty.com/listing/s-908/",
+    "title": "South Tower Residence 908",
+    "tower": "South Tower",
+    "floor": 9,
+    "price": "$2,195,000",
+    "priceNum": 2195000,
+    "beds": 3,
+    "baths": "3.5",
+    "den": true,
+    "sqft_air": 2260,
+    "sqft_terrace": 520,
+    "sqft_total": 2780,
+    "exposure": "East · Marina Basin & Intracoastal",
+    "agent": "Kate Haueisen",
+    "agentRole": "Broker of Record & VP of Sales",
+    "agentImg": "assets/kate-1.webp",
+    "agentPhone": "(646) 342-8410",
+    "agentEmail": "kate@oculus-realty.com",
+    "description": "Spacious three-bedroom residence with dedicated multi-use den. Terraces accessible from primary suite and living salon, floor-to-ceiling hurricane glass, and direct sightlines over the Lake Park Harbor Marina basin.",
+    "remote_photos": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/property-media/exterior-02.jpg",
+      "assets/listings/curated/s-908/plan-rendering-1.jpg",
+      "assets/listings/curated/s-908/plan-rendering-2.jpg",
+      "assets/listings/curated/s-908/plan-rendering-3.jpg",
+      "assets/listings/curated/s-908/plan-rendering-4.jpg",
+      "assets/property-media/exterior-08.jpg",
+      "assets/property-media/exterior-09.jpg",
+      "assets/property-media/exterior-18.jpg"
+    ],
+    "featured_image": "assets/listings/curated/s-908/plan-rendering-1.jpg",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-027-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/012-220LakeShoreDrive-LakePark-FL-33403-SMALL-1-scaled.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Resort-Pool-007-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Lobby-002-220LakeShoreDrive-LakePark-FL-33403-FULL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Fitness-036-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Restaurants-BSX04544-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Sky-Suite-6.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-001-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/property-media/exterior-02.jpg",
+        "caption": "Waterfront towers at Lake Park Harbor",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/003-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/listings/curated/s-908/plan-rendering-1.jpg",
+        "caption": "Kitchen · G.04 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/South Tower/G.04/N220_Unit G.04_Cam001_Kitchen.jpg",
+        "floor_plan": "G.04"
+      },
+      {
+        "local": "assets/listings/curated/s-908/plan-rendering-2.jpg",
+        "caption": "Dining area · G.04 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/South Tower/G.04/N220_Unit G.04_Cam002_Dining.jpg",
+        "floor_plan": "G.04"
+      },
+      {
+        "local": "assets/listings/curated/s-908/plan-rendering-3.jpg",
+        "caption": "Living room · G.04 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/South Tower/G.04/N220_Unit G.04_Cam004_Living Room.jpg",
+        "floor_plan": "G.04"
+      },
+      {
+        "local": "assets/listings/curated/s-908/plan-rendering-4.jpg",
+        "caption": "Bedroom · G.04 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/South Tower/G.04/N220_Unit G.04_Cam005_Master Bedroom.jpg",
+        "floor_plan": "G.04"
+      },
+      {
+        "local": "assets/property-media/exterior-08.jpg",
+        "caption": "Nautilus 220 from across the water",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/015-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-09.jpg",
+        "caption": "Rooftop lap pool from above",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/018-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-18.jpg",
+        "caption": "Rooftop pool at sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/053-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-08.jpg",
+        "caption": "Nautilus 220 from across the water",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/015-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-09.jpg",
+        "caption": "Rooftop lap pool from above",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/018-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-18.jpg",
+        "caption": "Rooftop pool at sunset",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/053-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/waterfront.mp4",
+      "caption": "Nautilus 220 waterfront aerials",
+      "poster": "assets/property-media/exterior-11.jpg",
+      "source_file": "Videos/Living Proof Photography/July 2026/nautilus_220 (2160p).mp4"
+    },
+    "interior_media": "floor_plan_renderings",
+    "floor_plan_reference": {
+      "code": "G.04",
+      "source_file": "Sales Team/Nautilus 220 - Buyer Communications/Nautilus 220 Prospectus/Nautilus 220 - Prospectus.pdf",
+      "page": 253
+    },
+    "gallery_note": "These interior images are architectural renderings of Plan G.04. Contact Oculus Realty for current residence photos.",
+    "listedOnSite": true
+  },
+  {
+    "id": "n-2219",
+    "slug": "n-2219",
+    "url": "https://oculus-realty.com/listing/n-2219/",
+    "title": "North Tower Residence 2219 · 2 beds / 2.5 baths",
+    "tower": "North Tower",
+    "floor": 22,
+    "price": "$1,750,000",
+    "priceNum": 1750000,
+    "beds": 2,
+    "baths": "2.5",
+    "den": false,
+    "sqft_air": 1890,
+    "sqft_terrace": 430,
+    "sqft_total": 2320,
+    "exposure": "Crown Elevation · Sunset & Intracoastal Vista",
+    "agent": "Kate Haueisen",
+    "agentRole": "Broker of Record & VP of Sales",
+    "agentImg": "assets/kate-1.webp",
+    "agentPhone": "(646) 342-8410",
+    "agentEmail": "kate@oculus-realty.com",
+    "description": "Residence 2219 on Floor 22 offering elevated privacy and dramatic horizon perspectives. Features high 12-ft ceiling heights, deep entertainer terrace, spa bathrooms, and turnkey designer finishes.",
+    "remote_photos": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "local_photos": [
+      "assets/property-media/exterior-14.jpg",
+      "assets/listings/curated/n-2219/plan-rendering-1.jpg",
+      "assets/listings/curated/n-2219/plan-rendering-2.jpg",
+      "assets/listings/curated/n-2219/plan-rendering-3.jpg",
+      "assets/listings/curated/n-2219/plan-rendering-4.jpg",
+      "assets/property-media/exterior-11.jpg",
+      "assets/property-media/exterior-05.jpg",
+      "assets/property-media/exterior-15.jpg"
+    ],
+    "featured_image": "assets/listings/curated/n-2219/plan-rendering-1.jpg",
+    "original_photo_urls": [
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-043-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/09/3_004__dsc0130_final.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Sky-Suite-6.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-011-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Resort-Pool-007-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Exterior-027-220LakeShoreDrive-LakePark-FL-33403-FULL-1-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Rooftop-Pool-028-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Fitness-036-220LakeShoreDrive-LakePark-FL-33403-SMALL-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Restaurants-BSX04544-1.webp",
+      "https://oculus-realty.com/wp-content/uploads/2026/04/Lobby-002-220LakeShoreDrive-LakePark-FL-33403-FULL-1.webp"
+    ],
+    "gallery": [
+      {
+        "local": "assets/property-media/exterior-14.jpg",
+        "caption": "Nautilus 220 towers at dusk",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/043-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/listings/curated/n-2219/plan-rendering-1.jpg",
+        "caption": "Kitchen · A.10 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/A.10/N220_Unit A.10_Cam001_Kitchen.jpg",
+        "floor_plan": "A.10"
+      },
+      {
+        "local": "assets/listings/curated/n-2219/plan-rendering-2.jpg",
+        "caption": "Dining area · A.10 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/A.10/N220_Unit A.10_Cam002_Dining.jpg",
+        "floor_plan": "A.10"
+      },
+      {
+        "local": "assets/listings/curated/n-2219/plan-rendering-3.jpg",
+        "caption": "Living room · A.10 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/A.10/N220_Unit A.10_Cam004_Living Room.jpg",
+        "floor_plan": "A.10"
+      },
+      {
+        "local": "assets/listings/curated/n-2219/plan-rendering-4.jpg",
+        "caption": "Bedroom · A.10 floor plan rendering",
+        "kind": "rendering",
+        "source_file": "Renderings/Residence Perspectives/North Tower/A.10/N220_Unit A.10_Cam005_Master Bedroom001.jpg",
+        "floor_plan": "A.10"
+      },
+      {
+        "local": "assets/property-media/exterior-11.jpg",
+        "caption": "Aerial of the waterfront towers",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/027-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-05.jpg",
+        "caption": "Rooftop pool and the waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/011-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-15.jpg",
+        "caption": "Sunset over the Nautilus 220 waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/045-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_gallery": [
+      {
+        "local": "assets/property-media/exterior-11.jpg",
+        "caption": "Aerial of the waterfront towers",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/027-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-05.jpg",
+        "caption": "Rooftop pool and the waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Daytime/011-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      },
+      {
+        "local": "assets/property-media/exterior-15.jpg",
+        "caption": "Sunset over the Nautilus 220 waterfront",
+        "kind": "building",
+        "source_file": "Photos/Completion & Final Installs/February 2026 - Living Proof Photography/EXTERIORS - FAVORITES/Sunset/045-220LakeShoreDrive-LakePark-FL-33403-FULL.jpg"
+      }
+    ],
+    "property_video": {
+      "local": "assets/property-media/sunset.mp4",
+      "caption": "Nautilus 220 at sunset",
+      "poster": "assets/property-media/exterior-15.jpg",
+      "source_file": "Videos/Living Proof Photography/July 2026/nautilus_220 (2160p).mp4"
+    },
+    "interior_media": "floor_plan_renderings",
+    "floor_plan_reference": {
+      "code": "A.10",
+      "source_file": "Sales Team/Nautilus 220 - Buyer Communications/Nautilus 220 Prospectus/Nautilus 220 - Prospectus.pdf",
+      "page": 250
+    },
+    "gallery_note": "These interior images are architectural renderings of Plan A.10. Contact Oculus Realty for current residence photos.",
+    "listedOnSite": true
+  }
+]

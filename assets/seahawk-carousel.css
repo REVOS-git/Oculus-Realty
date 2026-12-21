@@ -1,0 +1,50 @@
+.seahawk-feature { min-width: 0; align-self: start; }
+.rhythm-carousel.seahawk-carousel { margin: 0 0 18px; }
+.seahawk-carousel .rhythm-viewport { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #172631; touch-action: pan-y; }
+.seahawk-carousel .rhythm-slide { position: absolute; inset: 0; opacity: 0; transition: opacity .35s ease; pointer-events: none; }
+.seahawk-carousel .rhythm-slide.is-active { opacity: 1; }
+.seahawk-carousel .rhythm-slide img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.seahawk-carousel :is(.rhythm-prev,.rhythm-next) { position: absolute; z-index: 2; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid #fff9; border-radius: 50%; color: #fff; background: #101b24bb; font: 28px/1 system-ui; cursor: pointer; }
+.seahawk-carousel .rhythm-prev { left: 12px; }
+.seahawk-carousel .rhythm-next { right: 12px; }
+.seahawk-carousel .rhythm-controls { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 10px; }
+.seahawk-carousel .rhythm-dots { display: flex; gap: 9px; }
+.seahawk-carousel .rhythm-dot { width: 10px; height: 10px; border: 1px solid #526877; border-radius: 50%; padding: 0; background: transparent; cursor: pointer; }
+.seahawk-carousel .rhythm-dot[aria-selected="true"] { background: #097cab; border-color: #097cab; }
+.seahawk-carousel small { color: #47545d; }
+.seahawk-carousel small a { text-decoration: underline; }
+@media (max-width: 767px) { .seahawk-carousel .rhythm-viewport { aspect-ratio: 4 / 5; } }
+@media (prefers-reduced-motion: reduce) { .seahawk-carousel .rhythm-slide { transition: none; } }
+
+.restaurant-logo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(12px, 3vw, 32px);
+  margin-top: 22px;
+}
+.restaurant-logo-pair > a:is(.dining-logo,.oc-restaurant-logo) {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  gap: 10px;
+}
+.restaurant-logo-pair > a:is(.dining-logo,.oc-restaurant-logo) > img {
+  width: 100%;
+  max-width: 220px;
+  height: clamp(95px, 13vw, 152px);
+  object-fit: contain;
+}
+
+.restaurant-logo-pair {
+  grid-column: 1 / -1;
+  width: min(100%, 900px);
+  justify-self: center;
+}
+.restaurant-logo-pair > a:is(.dining-logo,.oc-restaurant-logo) > img {
+  max-width: 440px;
+  height: clamp(110px, 24vw, 292px);
+}

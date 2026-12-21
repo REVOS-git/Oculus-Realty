@@ -1,0 +1,81 @@
+/* Brand guide for the Editorial building page on Oculus staging. */
+body.oc-staging-building {
+  --n220-navy: #0C2240;
+  --n220-blue: #6DA8C8;
+  --n220-grey: #F2F2F4;
+  --oc-display: "DM Serif Display", Georgia, serif;
+  --oc-body: "Public Sans", Arial, sans-serif;
+  --oc-cerulean: var(--n220-navy);
+  --ink: var(--n220-navy);
+  --paper: #fff;
+  --muted: rgba(12, 34, 64, .82);
+  --line: rgba(12, 34, 64, .18);
+  color: var(--n220-navy);
+  font-family: var(--oc-body);
+}
+
+body.oc-staging-building :is(h1, h2, h3, h4) {
+  font-family: var(--oc-display);
+  font-weight: 400;
+}
+
+body.oc-staging-building :is(.header, .mobile-nav, .residences, .savor-dining) {
+  background-color: #fff;
+  color: var(--n220-navy);
+}
+
+body.oc-staging-building .intro {
+  background-color: var(--n220-grey);
+  color: var(--n220-navy);
+}
+
+body.oc-staging-building :is(.intro, .residences, .savor-dining) h2 em {
+  color: var(--n220-navy);
+}
+
+body.oc-staging-building :is(.lifestyle, footer, .editorial-pool span) {
+  background-color: var(--n220-navy);
+  color: #fff;
+}
+
+body.oc-staging-building footer {
+  --ink: #fff;
+  --muted: rgba(255, 255, 255, .88);
+  --line: rgba(255, 255, 255, .22);
+}
+
+body.oc-staging-building .lifestyle h2 em,
+body.oc-staging-building .rhythm-closing,
+body.oc-staging-building .hero-sea-sky {
+  color: var(--n220-blue);
+}
+
+body.oc-staging-building :is(.hero, .closing-with-film, .rhythm-video, .rhythm-viewport) {
+  background-color: var(--n220-navy);
+}
+
+body.oc-staging-building .closing {
+  border-color: var(--n220-blue);
+}
+
+body.oc-staging-building :is(.header-cta, .mobile-tour-cta, .closing a[data-tour-open]) {
+  border-color: var(--n220-navy);
+}
+
+body.oc-staging-building :is(.mobile-tour-cta, .closing a[data-tour-open], .dining-visit) {
+  background: var(--n220-navy);
+  color: #fff;
+}
+
+body.oc-staging-building :is(.mobile-tour-cta, .closing a[data-tour-open], .dining-visit):hover {
+  background: var(--n220-blue);
+  color: var(--n220-navy);
+}
+
+body.oc-staging-building .dining-reveal-trigger {
+  border-color: transparent;
+}
+
+body.oc-staging-building :is(a, button):focus-visible {
+  outline-color: var(--n220-blue);
+}

@@ -1,0 +1,257 @@
+.oc-header {
+  --header-gap: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--oc-white);
+  border-bottom: 1px solid rgb(0 0 0 / 16%);
+  color: var(--oc-black);
+}
+
+.oc-header,
+.oc-header * { box-sizing: border-box; }
+
+body { --header-offset: 80px; }
+
+.oc-header-inner {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding-inline: clamp(12px, 2vw, 32px);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: 68px;
+  grid-template-areas: "brand actions";
+  align-items: center;
+  column-gap: var(--header-gap);
+}
+
+.oc-header-brand {
+  grid-area: brand;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  width: clamp(105px, 26vw, 152px);
+}
+
+.oc-header-brand img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.oc-header a { text-decoration: none; }
+
+.oc-header a:focus-visible,
+.oc-header button:focus-visible {
+  outline: 2px solid var(--oc-cerulean);
+  outline-offset: 3px;
+}
+
+.oc-header-actions {
+  grid-area: actions;
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: var(--header-gap);
+}
+
+.oc-header-phone,
+.oc-header-cta,
+.oc-header-back,
+.oc-header-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+.oc-header-phone,
+.oc-header-back {
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--oc-black);
+}
+
+.oc-header-phone i { color: var(--oc-cerulean); }
+
+.oc-header-cta {
+  justify-content: center;
+  border: 0;
+  border-radius: 24px;
+  padding: 0 14px;
+  background: var(--oc-cerulean);
+  color: var(--oc-white);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.oc-header-cta:hover { filter: brightness(.88); }
+
+.oc-header-nav {
+  grid-area: nav;
+  display: flex;
+  align-items: center;
+}
+
+.oc-header-nav a {
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--oc-black);
+}
+
+/* Keep the glow behind the label and out of the click target. */
+:is(.oc-header-nav, .oc-site-map) a {
+  position: relative;
+  isolation: isolate;
+}
+
+:is(.oc-header-nav, .oc-site-map) a::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -3px -9px;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, rgb(9 124 171 / 15%), transparent 73%);
+  opacity: 0;
+  transition: opacity 150ms ease;
+}
+
+:is(.oc-header-nav, .oc-site-map) a:focus-visible::before {
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  :is(.oc-header-nav, .oc-site-map) a:hover::before {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.oc-header-nav, .oc-site-map) a::before {
+    transition: none;
+  }
+}
+
+
+.oc-header-nav .oc-header-property,
+.oc-header-nav a:hover,
+.oc-header-phone:hover,
+.oc-header-back:hover {
+  color: var(--oc-cerulean);
+}
+
+.oc-header-cta-short { display: none; }
+
+@media (max-width: 479px) {
+  .oc-header-cta-full { display: none; }
+  .oc-header-cta-short { display: inline; }
+  .oc-header-actions .oc-header-cta { padding-inline: 12px; }
+}
+
+@media (max-width: 359px) {
+  .oc-header { --header-gap: 10px; }
+  .oc-header-phone i { display: none; }
+}
+
+@media (width < 960px) {
+  body:has(.oc-header-nav) { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+
+  .oc-header-nav {
+    position: fixed;
+    inset-inline: max(10px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    justify-content: space-evenly;
+    max-width: 460px;
+    margin-inline: auto;
+    padding: 4px 8px;
+    border: 1px solid rgb(0 0 0 / 17%);
+    border-radius: 28px;
+    background: var(--oc-white);
+    box-shadow: 0 8px 26px rgb(0 0 0 / 45%);
+  }
+
+  .oc-header-nav a {
+    min-width: 44px;
+    padding-inline: 3px;
+    font-size: clamp(12px, 3.25vw, 14px);
+  }
+}
+
+@media (min-width: 960px) {
+  body { --header-offset: 92px; }
+
+  .oc-header-inner {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "brand nav actions";
+    grid-template-rows: 80px;
+  }
+
+  .oc-header-nav {
+    --nav-gap: clamp(22px, calc(7vw - 44px), 64px);
+    justify-content: center;
+    gap: var(--nav-gap);
+    height: 100%;
+  }
+
+  .oc-header-nav a + a::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    inset-inline-start: calc(var(--nav-gap) / -2);
+    width: 1px;
+    height: 32px;
+    transform: translate(-50%, -50%);
+    background: rgb(0 0 0 / 19%);
+    pointer-events: none;
+  }
+}
+
+@media (min-width: 1280px) {
+  .oc-header-inner { column-gap: 28px; }
+  .oc-header-actions { gap: 22px; }
+}
+
+.oc-detail-header {
+  max-width: 1320px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: 56px 52px;
+  grid-template-areas: "brand phone" "back inquiry";
+}
+
+.oc-detail-header .oc-header-back { grid-area: back; }
+.oc-detail-header .oc-header-phone { grid-area: phone; justify-self: end; }
+.oc-detail-header .oc-header-cta { grid-area: inquiry; }
+
+body:has(.oc-detail-header) { --header-offset: 120px; }
+
+@media (max-width: 359px) {
+  .oc-detail-header .oc-header-cta { padding-inline: 10px; }
+}
+
+@media (min-width: 640px) {
+  .oc-detail-header {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    grid-template-rows: 80px;
+    grid-template-areas: "brand back phone inquiry";
+  }
+
+  body:has(.oc-detail-header) { --header-offset: 92px; }
+}
+
+#hero-cinematic,
+#about-oculus,
+#portfolio,
+#elevation-explorer,
+#video-tour-section,
+#marina-section,
+#team-section,
+#virtual-tour,
+#residence-gallery,
+#property-scenery,
+#inquiry-section {
+  scroll-margin-top: var(--header-offset);
+}

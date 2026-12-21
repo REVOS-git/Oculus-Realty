@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oculus Realty · Nautilus 220 Luxury Palm Beaches | Cinematic Motion</title>
+  <meta name="description" content="Oculus Realty, the exclusive on-site brokerage at Nautilus 220, 220 Lake Shore Drive, Lake Park, FL. Browse waterfront residences for sale and for rent.">
+  <link rel="icon" href="assets/cropped-favicon@2x-300x300.webp" type="image/webp">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300;1,400;1,500;1,700;1,900&amp;family=Playfair+Display:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/oculus-tailwind.js"></script>
+
+  <style>
+    /* Permanent Cinematic Motion (Ocean Breeze Theme) Styling */
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: var(--oc-body);
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Scroll Progress Indicator */
+    #scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: #097cab;
+      z-index: 9999;
+      width: 0%;
+      transition: width 0.12s ease-out;
+    }
+
+    /* Smooth Down-Page Reveal Animations */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(35px);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.95) translateY(20px);
+      transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-scale.is-visible {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+
+    .reveal-stagger-1 { transition-delay: 0.1s; }
+    .reveal-stagger-2 { transition-delay: 0.2s; }
+    .reveal-stagger-3 { transition-delay: 0.3s; }
+    .reveal-stagger-4 { transition-delay: 0.4s; }
+
+    /* Parallax & Drift Animations */
+    @keyframes slowDrift {
+      0% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-10px) scale(1.02); }
+      100% { transform: translateY(0px) scale(1); }
+    }
+    .animate-drift {
+      animation: slowDrift 16s ease-in-out infinite;
+    }
+
+
+    /* Rendition 2: Cinematic Motion (Ocean Breeze Theme · Fluid Storytelling & Parallax) */
+    body.rendition-cinematic {
+      background-color: #000;
+      color: #fff;
+    }
+    body.rendition-cinematic .theme-section-bg {
+      background-color: rgba(0, 0, 0, 0.94);
+    }
+    body.rendition-cinematic .theme-section-bg-alt {
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.97) 0%, rgba(16, 16, 16, 0.85) 50%, rgba(0, 0, 0, 0.97) 100%);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    body.rendition-cinematic .theme-section-border {
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+    body.rendition-cinematic .cinematic-transition-divider {
+      display: flex !important;
+    }
+    body.rendition-cinematic .cinematic-transition-divider .divider-line {
+      background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(9, 124, 171, 0.4), transparent) !important;
+    }
+    body.rendition-cinematic .cinematic-transition-divider .divider-orb {
+      background-color: #097cab !important;
+      box-shadow: 0 0 16px #097cab, 0 0 32px rgba(9, 124, 171, 0.5) !important;
+    }
+    body.rendition-cinematic .theme-card {
+      background: rgba(17, 17, 17, 0.75);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 20px 45px -10px rgba(0, 0, 0, 0.9);
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    body.rendition-cinematic .theme-card:hover {
+      transform: translateY(-6px) scale(1.015);
+      border-color: rgba(9, 124, 171, 0.8);
+      box-shadow: 0 25px 50px -10px rgba(0, 0, 0, 0.95), 0 0 32px rgba(9, 124, 171, 0.35);
+    }
+    body.rendition-cinematic .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(40px) scale(0.97);
+      transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1), filter 1s cubic-bezier(0.16, 1, 0.3, 1);
+      filter: blur(8px);
+      will-change: opacity, transform, filter;
+    }
+    body.rendition-cinematic .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0px);
+    }
+    body.rendition-cinematic .reveal-scale {
+      opacity: 0;
+      transform: scale(0.93) translateY(25px);
+      transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1), filter 1s cubic-bezier(0.16, 1, 0.3, 1);
+      filter: blur(8px);
+      will-change: opacity, transform, filter;
+    }
+    body.rendition-cinematic .reveal-scale.is-visible {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+      filter: blur(0px);
+    }
+
+    @keyframes oc-hero-color-sweep {
+      from { background-position: 100% 0; }
+      to { background-position: 0% 0; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      @supports (background-clip: text) or (-webkit-background-clip: text) {
+        #hero-cinematic h1 {
+          background-image: linear-gradient(100deg, var(--oc-white) 40%, var(--oc-cerulean) 48%, var(--oc-white) 56%);
+          background-size: 250% 100%;
+          background-position: 100% 0;
+          -webkit-background-clip: text;
+          background-clip: text;
+          -webkit-text-fill-color: transparent;
+          color: transparent;
+          filter: drop-shadow(0 2px 18px rgb(0 0 0 / 35%));
+          animation: oc-hero-color-sweep 7s ease-in-out infinite;
+        }
+
+        #hero-cinematic h1 .text-brand-accent { color: inherit; }
+      }
+    }
+
+    .oc-team-contact {
+      margin-top: auto;
+    }
+
+    .oc-team-contact a {
+      display: block;
+      min-height: 44px;
+      padding: 12px 0;
+      color: var(--oc-black);
+      font-size: 0.875rem;
+      font-weight: 600;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .oc-team-contact a:hover,
+    .oc-team-contact a:focus-visible {
+      color: var(--oc-cerulean);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #000;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #303030;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #097cab;
+    }
+  </style>
+<link rel="stylesheet" href="assets/inquiries.css">
+<link rel="stylesheet" href="assets/site-header.css">
+<link rel="stylesheet" href="assets/sale-prices.css">
+<link rel="stylesheet" href="assets/portfolio-price-badges.css">
+  <link rel="stylesheet" href="assets/oculus-brand.css">
+  <link rel="stylesheet" href="assets/layout-preview.css?v=single-page">
+  <script defer src="assets/layout-preview.js?v=single-page"></script>
+  <link rel="stylesheet" href="assets/media-links.css">
+  <style>
+    .oc-card-preview {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .25s ease;
+    }
+    @media (max-width: 767px), (hover: none) {
+      [data-hover-preview] :is(a, button),
+      [data-scroll-preview] button {
+        touch-action: pan-y pinch-zoom;
+      }
+      :is([data-hover-preview], [data-scroll-preview]) :is(img, video) {
+        -webkit-user-drag: none;
+        user-select: none;
+      }
+    }
+    .oc-card-preview--portrait {
+      object-fit: contain;
+      background: #101820;
+    }
+    .oc-card-preview.is-playing { opacity: 1; }
+    .oc-card-preview.is-playing + .oc-tour-play-overlay { opacity: 0; }
+    @media (prefers-reduced-motion: reduce) { .oc-card-preview { transition: none; } }
+  </style>
+  <script defer src="assets/card-previews.js?v=one-row"></script>
+<style>
+footer .site-layout-control {
+  position: static; inset: auto; transform: none; margin: 24px auto 0;
+  width: fit-content; background: transparent; border-color: #526877;
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const picker = document.querySelector('body > .site-layout-control');
+  if (!picker) return;
+  const frame = document.querySelector('.site-layout-screen iframe');
+  const placePicker = () => {
+    const footer = (frame ? frame.contentDocument : document)?.querySelector('footer');
+    if (footer) footer.append(picker);
+  };
+  frame?.addEventListener('load', placePicker);
+  placePicker();
+});
+</script>
+</head>
+<body class="oc-brand-page rendition-cinematic relative antialiased selection:bg-brand-accent selection:text-white">
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- ========================================================================= -->
+  <!-- MAIN SITE NAVIGATION                                                      -->
+  <!-- ========================================================================= -->
+  <header class="oc-header">
+    <div class="oc-header-inner">
+      <a href="#hero-cinematic" class="oc-header-brand">
+        <img src="assets/oculus-realty-logo-rich-black-horiz.svg" width="500" height="129" alt="Oculus Realty">
+      </a>
+
+      <div class="oc-header-actions">
+        <a href="tel:+15618679795" class="oc-header-phone">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <span>(561) 867-9795</span>
+        </a>
+        <button type="button" class="oc-header-cta" data-inquiry-open aria-haspopup="dialog" aria-controls="tour-inquiry-dialog" aria-label="VIP Showing">
+          <span class="oc-header-cta-full">VIP Showing</span>
+          <span class="oc-header-cta-short" aria-hidden="true">VIP</span>
+        </button>
+      </div>
+
+      <nav class="oc-header-nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="#team-section">Team</a>
+        <a href="?market=rent#portfolio" onclick="setPortfolioMarketMode('rent')">Rent</a>
+        <a href="?market=sale#portfolio" onclick="setPortfolioMarketMode('sale')">Buy</a>
+        <a class="oc-header-property" href="https://nautilus-220.vercel.app/">Nautilus 220</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================================================================= -->
+  <!-- FLAGSHIP HERO: CINEMATIC MOTION & STORYTELLING (OCEAN BREEZE THEME)       -->
+  <!-- ========================================================================= -->
+  <section id="hero-cinematic" class="hero-rendition relative min-h-[92vh] flex items-center justify-center overflow-hidden py-24 px-4">
+    
+    <!-- Cinematic Full-Bleed Video Background with Ocean Breeze Ambient Drift -->
+    <div class="absolute inset-0 z-0 overflow-hidden">
+      <video id="hero-cinematic-video" autoplay loop muted playsinline poster="assets/n220_ext008_-9-2560x1440-1.webp" class="w-full h-full object-cover object-center animate-drift brightness-[0.72] filter parallax-layer" data-parallax-speed="0.12">
+        <source src="https://nautilus220.com/wp-content/uploads/2026/03/nautilus_220_horizontal-V6-2160p.mp4" type="video/mp4">
+      </video>
+        <a class="oc-media-residences" href="#portfolio" aria-label="View available residences"></a>
+      <div class="absolute inset-0 bg-gradient-to-t from-[#000] via-[#000]/45 to-[#000]/80"></div>
+    </div>
+
+    <!-- Centered Storytelling Stage with Fluid Reveal Transitions -->
+    <div class="relative z-10 max-w-4xl mx-auto text-center text-white space-y-6 px-4 reveal-on-scroll is-visible">
+      
+      <h1 class="font-serif text-5xl sm:text-7xl lg:text-8xl font-bold tracking-tight text-white drop-shadow-2xl leading-[1.04]">
+ Where Ocean Breeze <br class="hidden sm:inline"><span class="text-brand-accent">Meets The Sky.</span>
+      </h1>
+
+      <p class="text-base sm:text-xl text-cyan-50/90 font-medium max-w-2xl mx-auto leading-relaxed drop-shadow">
+        An immersive waterfront journey down The Palm Beaches. Experience the gentle ocean breeze across the Nautilus 220 dual 24-story towers.
+      </p>
+      <p class="max-w-xl mx-auto text-sm sm:text-base leading-relaxed text-white drop-shadow">
+        <strong>Oculus Realty is the in-house brokerage at Nautilus 220.</strong> Our on-site team helps buyers and renters explore available residences, compare floor plans, and arrange private tours.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 pt-6">
+        <a href="#portfolio" class="px-8 py-4 rounded-full text-xs font-bold uppercase tracking-widest bg-brand-accent text-white shadow-xl transition-all flex items-center gap-2 hover:scale-105">
+          <i class="fa-solid fa-gem text-sm"></i>
+          <span>Explore Residences</span>
+        </a>
+        <a href="https://nautilus-220.vercel.app/" class="px-8 py-4 rounded-full text-xs font-bold uppercase tracking-widest bg-white/5 hover:bg-white/15 text-white border border-cyan-500/30 backdrop-blur-md shadow-xl transition-all flex items-center gap-2 hover:scale-105 hover:border-brand-accent hover:shadow-[0_0_26px_rgba(9,124,171,0.85)] focus-visible:border-brand-accent focus-visible:shadow-[0_0_26px_rgba(9,124,171,0.85)]">
+          <i class="fa-solid fa-building text-sm text-cyan-300" aria-hidden="true"></i>
+          <span>Explore Nautilus 220</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- Downward Cinematic Storytelling Divider -->
+  <div class="cinematic-transition-divider relative z-20 flex-col items-center justify-center -my-4 pointer-events-none">
+    <div class="w-px h-10 bg-gradient-to-b from-brand-accent/80 via-brand-accent/40 to-transparent"></div>
+    <div class="w-2 h-2 rounded-full bg-brand-accent shadow-[0_0_12px_#097cab]"></div>
+  </div>
+
+  <section id="nautilus-showcase" class="py-20 sm:py-28 border-y theme-section-border theme-section-bg-alt relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mb-12 space-y-3 reveal-on-scroll">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-accent block">On-Site Sales Flagship</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white tracking-tight">
+          <a href="https://nautilus-220.vercel.app/" class="hover:text-brand-accent transition-colors inline-block" title="Explore Nautilus 220 Architecture & Design Study">Nautilus 220 · 220 Lake Shore Drive</a>
+        </h2>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          Nautilus 220 comprises 330 residences across two 24-story towers in Lake Park, with sweeping views of the Atlantic Ocean and Intracoastal Waterway. Oculus Realty leads sales and leasing on site.
+        </p>
+      </div>
+
+      <!-- Real Asset Feature Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Feature 1: Dual Towers Exterior -->
+        <div data-hover-preview class="theme-card rounded-2xl overflow-hidden group shadow-lg hover:shadow-2xl transition-all reveal-on-scroll reveal-stagger-1 border border-slate-800">
+          <div class="aspect-video overflow-hidden relative">
+            <a href="https://nautilus-220.vercel.app/" class="block w-full h-full" aria-label="Explore Nautilus 220">
+              <img src="assets/n220-landing-page-image.webp" alt="Nautilus 220 Dual Towers" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='assets/exterior-012-220lakeshoredrive-lakepark-fl-33403-full-1.webp'">
+              <video class="oc-card-preview" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/previews/residence-interiors-landscape.mp4"></video>
+            </a>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent pointer-events-none"></div>
+            <span class="pointer-events-none absolute bottom-4 left-4 text-white text-xs font-bold uppercase tracking-wider bg-black/60 backdrop-blur-sm px-3 py-1 rounded-full border border-white/20">Dual 24-Story Towers</span>
+            <a href="https://nautilus-220.vercel.app/" class="absolute top-4 right-4 bg-brand-accent  text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-lg transition-all flex items-center gap-1.5">
+              <i class="fa-solid fa-building text-[9px]"></i>
+              <span>Building Study →</span>
+            </a>
+          </div>
+          <div class="p-6 space-y-3">
+            <h3 class="font-serif text-2xl font-bold text-white group-hover:text-brand-accent transition-colors">
+              <a href="https://nautilus-220.vercel.app/">Two- and Three-Bedroom Residences</a>
+            </h3>
+            <p class="text-xs text-slate-400 leading-relaxed">Two- and three-bedroom residences with open layouts, floor-to-ceiling windows, and generous terraces.</p>
+            <div class="oc-sale-preview-row pt-2 flex items-center justify-between text-xs font-bold">
+              <span class="oc-sale-preview-price text-brand-accent">From $1.35M</span>
+              <div class="flex items-center gap-3">
+                <a href="https://nautilus-220.vercel.app/" class="text-brand-accent hover:underline">Explore Building &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2: Sky Oasis -->
+        <div data-hover-preview class="theme-card rounded-2xl overflow-hidden group shadow-lg hover:shadow-2xl transition-all reveal-on-scroll reveal-stagger-2 border border-slate-800">
+          <div class="aspect-video overflow-hidden relative">
+            <button type="button" onclick="openVideoPlayerModal('amenities')" class="block h-full w-full cursor-pointer" aria-label="Watch Amenity Tour">
+              <img src="assets/exterior-021-220lakeshoredrive-lakepark-fl-33403-small-1.webp" alt="The Nautilus 220 resort pool" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='assets/exterior-043-220lakeshoredrive-lakepark-fl-33403-full-1.webp'">
+              <video class="oc-card-preview" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/previews/sky-oasis-rooftop.mp4"></video>
+            </button>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent pointer-events-none"></div>
+            <span class="pointer-events-none absolute bottom-4 left-4 text-white text-xs font-bold uppercase tracking-wider bg-black/60 backdrop-blur-sm px-3 py-1 rounded-full border border-white/20">Resort-Style Amenities</span>
+          </div>
+          <div class="p-6 space-y-3">
+            <h3 class="font-serif text-2xl font-bold text-white">Sky Oasis</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">Explore the resort pool and cabanas, rooftop lap pool, wellness center, yoga and spin studios, sauna and steam rooms, resident lounges, theater, bowling, sports simulators, putting green, dog run and more.</p>
+            <div class="pt-2 flex items-center justify-between text-xs font-bold">
+              <button onclick="openVideoPlayerModal('amenities')" class="text-slate-300 hover:text-brand-accent transition-colors flex items-center gap-1">
+                <i class="fa-solid fa-play text-[10px]"></i> Watch Amenity Tour
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Downward Cinematic Storytelling Divider -->
+  <div class="cinematic-transition-divider relative z-20 flex-col items-center justify-center -my-4 pointer-events-none">
+    <div class="w-px h-10 bg-gradient-to-b from-brand-accent/80 via-brand-accent/40 to-transparent"></div>
+    <div class="w-2 h-2 rounded-full bg-brand-accent shadow-[0_0_12px_#097cab]"></div>
+  </div>
+
+  <section id="video-tour-section" class="py-20 sm:py-28 border-b theme-section-border theme-section-bg-alt relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl space-y-3 mb-8">
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white tracking-tight">Residence Tours</h2>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">Take a closer look at the layouts, finishes, and outdoor spaces at Nautilus 220.</p>
+      </div>
+      <div class="mx-auto grid max-w-xs grid-cols-1 gap-8 md:max-w-none md:grid-cols-4 md:gap-5 lg:gap-6">
+        <article data-scroll-preview class="theme-card rounded-2xl overflow-hidden border border-slate-800 shadow-lg">
+          <button type="button" onclick="openVideoPlayerModal('residence-1001')" class="block w-full overflow-hidden text-left group">
+            <span class="relative block aspect-[9/16] w-full overflow-hidden bg-slate-950">
+              <img src="assets/listings/curated/n-1001/JJL8568.webp" alt="" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <video class="oc-card-preview oc-card-preview--portrait" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/tours/residence-1001.mp4"></video>
+              <span class="oc-tour-play-overlay absolute inset-0 grid place-items-center bg-black/30">
+                <span class="w-12 h-12 grid place-items-center rounded-full bg-brand-accent text-white"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+              </span>
+            </span>
+            <span class="block px-5 pt-5"><strong class="font-serif text-xl text-white">Residence 1001</strong><span class="block mt-1 text-sm text-slate-400">Play walkthrough</span></span>
+          </button>
+          <div class="flex flex-wrap gap-x-4 px-5 pb-3">
+            <a href="listing-n-1001.html" class="inline-flex min-h-[44px] items-center text-sm font-semibold text-cyan-300 underline underline-offset-4 hover:text-white">For Sale</a>
+          </div>
+        </article>
+        <article data-scroll-preview class="theme-card rounded-2xl overflow-hidden border border-slate-800 shadow-lg">
+          <button type="button" onclick="openVideoPlayerModal('residence-1412')" class="block w-full overflow-hidden text-left group">
+            <span class="relative block aspect-[9/16] w-full overflow-hidden bg-slate-950">
+              <img src="assets/listings/curated/s-1412/JJL1355.webp" alt="" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <video class="oc-card-preview oc-card-preview--portrait" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/tours/residence-1412.mp4"></video>
+              <span class="oc-tour-play-overlay absolute inset-0 grid place-items-center bg-black/30">
+                <span class="w-12 h-12 grid place-items-center rounded-full bg-brand-accent text-white"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+              </span>
+            </span>
+            <span class="block px-5 pt-5"><strong class="font-serif text-xl text-white">Residence 1412</strong><span class="block mt-1 text-sm text-slate-400">Play walkthrough</span></span>
+          </button>
+          <div class="flex flex-wrap gap-x-4 px-5 pb-3">
+            <a href="listing-s-1412.html" class="inline-flex min-h-[44px] items-center text-sm font-semibold text-cyan-300 underline underline-offset-4 hover:text-white">For Sale</a>
+            <a href="listing-rent-s-1412-rent.html" class="inline-flex min-h-[44px] items-center text-sm font-semibold text-cyan-300 underline underline-offset-4 hover:text-white">For Rent</a>
+          </div>
+        </article>
+        <article data-scroll-preview class="theme-card rounded-2xl overflow-hidden border border-slate-800 shadow-lg">
+          <button type="button" onclick="openVideoPlayerModal('residence-2111')" class="block w-full overflow-hidden text-left group">
+            <span class="relative block aspect-[9/16] w-full overflow-hidden bg-slate-950">
+              <img src="assets/listings/curated/n-2111/JJL9098-3.webp" alt="" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <video class="oc-card-preview oc-card-preview--portrait" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/tours/residence-2111.mp4"></video>
+              <span class="oc-tour-play-overlay absolute inset-0 grid place-items-center bg-black/30">
+                <span class="w-12 h-12 grid place-items-center rounded-full bg-brand-accent text-white"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+              </span>
+            </span>
+            <span class="block px-5 pt-5"><strong class="font-serif text-xl text-white">Residence 2111</strong><span class="block mt-1 text-sm text-slate-400">Play walkthrough</span></span>
+          </button>
+          <div class="flex flex-wrap gap-x-4 px-5 pb-3">
+            <a href="listing-n-2111.html" class="inline-flex min-h-[44px] items-center text-sm font-semibold text-cyan-300 underline underline-offset-4 hover:text-white">For Sale</a>
+          </div>
+        </article>
+        <article data-scroll-preview class="theme-card rounded-2xl overflow-hidden border border-slate-800 shadow-lg">
+          <button type="button" onclick="openVideoPlayerModal('residence-2302')" class="block w-full overflow-hidden text-left group">
+            <span class="relative block aspect-[9/16] w-full overflow-hidden bg-slate-950">
+              <img src="assets/listings/curated/s-2302/walkthrough-12.jpg" alt="" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <video class="oc-card-preview oc-card-preview--portrait" muted loop playsinline preload="none" aria-hidden="true" data-src="assets/tours/residence-2302.mp4"></video>
+              <span class="oc-tour-play-overlay absolute inset-0 grid place-items-center bg-black/30">
+                <span class="w-12 h-12 grid place-items-center rounded-full bg-brand-accent text-white"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+              </span>
+            </span>
+            <span class="block px-5 pt-5"><strong class="font-serif text-xl text-white">Residence 2302</strong><span class="block mt-1 text-sm text-slate-400">Play walkthrough</span></span>
+          </button>
+          <div class="flex flex-wrap gap-x-4 px-5 pb-3">
+            <a href="listing-rent-s-2302.html" class="inline-flex min-h-[44px] items-center text-sm font-semibold text-cyan-300 underline underline-offset-4 hover:text-white">For Rent</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Downward Cinematic Storytelling Divider -->
+  <div class="cinematic-transition-divider relative z-20 flex-col items-center justify-center -my-4 pointer-events-none">
+    <div class="w-px h-10 bg-gradient-to-b from-brand-accent/80 via-brand-accent/40 to-transparent"></div>
+    <div class="w-2 h-2 rounded-full bg-brand-accent shadow-[0_0_12px_#097cab]"></div>
+  </div>
+
+  <section id="portfolio" class="py-20 sm:py-28 oc-portfolio-showcase relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="space-y-2">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-accent block">The Palm Beaches Waterfront Portfolio</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-black tracking-tight">Curated Listings</h2>
+          <p class="text-sm text-slate-700">Explore residences for sale and rent at Nautilus 220, home to 330 waterfront residences across two towers in Lake Park.</p>
+        </div>
+
+        <!-- Portfolio actions and search -->
+        <div class="w-full md:w-80 flex flex-col items-stretch gap-3">
+        <button type="button" class="oc-inquiry-trigger" data-inquiry-open aria-haspopup="dialog" aria-controls="tour-inquiry-dialog" id="sale-list-inquiry">Request a Private Tour</button>
+        <button type="button" class="oc-inquiry-trigger" data-inquiry-open aria-haspopup="dialog" aria-controls="rental-inquiry-dialog" id="rent-list-inquiry" hidden>Check Rental Availability</button>
+          <div class="relative w-full">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-slate-700 text-xs"></i>
+          <input type="text" id="portfolio-search" aria-label="Search residences" oninput="filterPortfolio()" placeholder="Search residences, floors, views..." class="w-full pl-9 pr-4 py-2.5 rounded-full border border-slate-200 text-xs text-black placeholder-slate-700 bg-white focus:outline-none focus:border-brand-accent">
+          </div>
+        </div>
+      </div>
+
+      <!-- Market Mode Toggle -->
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+        <div class="flex items-center bg-white p-1 rounded-full border border-slate-200">
+          <button onclick="setPortfolioMarketMode('sale')" id="btn-market-sale" class="px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-brand-accent text-white shadow-md flex items-center gap-2">
+            <i class="fa-solid fa-key text-[11px]"></i>
+            <span>For Sale</span>
+          </button>
+          <button onclick="setPortfolioMarketMode('rent')" id="btn-market-rent" class="px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all text-slate-700 hover:text-brand-accent flex items-center gap-2">
+            <i class="fa-solid fa-building-user text-[11px]"></i>
+            <span>For Rent</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-3 text-xs text-slate-700">
+          <span id="market-mode-caption" class="text-brand-accent font-semibold">Move-In Residences for Sale</span>
+          <span class="text-slate-700">|</span>
+          <a href="https://nautilus-220.vercel.app/" class="text-slate-300 hover:text-brand-accent transition-colors flex items-center gap-1">
+            <i class="fa-solid fa-building text-[10px] text-brand-accent"></i>
+            <span>The Building Study →</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bedroom Filters & Sort Controls -->
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-200 pb-4">
+        <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by bedrooms">
+          <button type="button" onclick="setPortfolioBedrooms(0)" data-bedroom-count="0" aria-pressed="true" class="portfolio-tab active px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-brand-accent text-white shadow-sm">All Residences</button>
+          <button type="button" onclick="setPortfolioBedrooms(2)" data-bedroom-count="2" aria-pressed="false" class="portfolio-tab px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-all text-slate-700 hover:text-brand-accent bg-white">Two Bedrooms</button>
+          <button type="button" onclick="setPortfolioBedrooms(3)" data-bedroom-count="3" aria-pressed="false" class="portfolio-tab px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-all text-slate-700 hover:text-brand-accent bg-white">Three Bedrooms</button>
+        </div>
+
+        <!-- Sort Select -->
+        <div class="flex items-center gap-2 text-xs">
+          <label for="portfolio-sort" class="text-slate-700 font-semibold">Sort by</label>
+          <select id="portfolio-sort" onchange="filterPortfolio()" class="rounded-lg border border-slate-200 py-1.5 px-3 text-xs text-black font-medium focus:outline-none focus:border-brand-accent bg-white">
+            <option value="featured">Featured First</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="size-desc">Square Footage</option>
+          </select>
+        </div>
+
+      </div>
+
+      <!-- Listings Grid (Rendered Dynamically via JS) -->
+      <div>
+      </div>
+      <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Rendered via renderPortfolio() -->
+      </div>
+      <p id="rent-price-note" hidden class="mt-5 text-sm leading-relaxed text-slate-700">
+        * Featured monthly prices are for unfurnished annual leases.
+      </p>
+
+    </div>
+  </section>
+
+  <section id="team-section" class="py-20 sm:py-28 oc-portfolio-showcase relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      
+      <div class="max-w-3xl space-y-3">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-accent block">On-Site Sales Team & Advisors</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-black tracking-tight">Meet Oculus Realty</h2>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          The official on-site sales team at Nautilus 220 and trusted advisors across The Palm Beaches.
+        </p>
+      </div>
+
+      <!-- On-site team -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Kate Haueisen -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm p-6 text-center flex flex-col gap-4 hover:border-brand-accent/60 transition-all group">
+          <div class="w-36 h-36 mx-auto rounded-full overflow-hidden border-2 border-brand-accent/50 shadow-inner group-hover:scale-105 transition-transform duration-300">
+            <img src="assets/kate-1.webp" alt="Kate Haueisen" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://oculus-realty.com/wp-content/uploads/2026/03/kate-1.webp'">
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-bold text-black">Kate Haueisen</h3>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-accent block mt-0.5">Vice President of Sales/Broker</span>
+          </div>
+          <div class="oc-team-contact">
+            <a href="tel:+16463428410">646-342-8410</a>
+            <a href="mailto:kate@oculus-realty.com">kate@oculus-realty.com</a>
+          </div>
+        </div>
+
+        <!-- William Tomé -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm p-6 text-center flex flex-col gap-4 hover:border-brand-accent/60 transition-all group">
+          <div class="w-36 h-36 mx-auto rounded-full overflow-hidden border-2 border-brand-accent/50 shadow-inner group-hover:scale-105 transition-transform duration-300">
+            <img src="assets/william-tome.webp" alt="William Tomé" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://oculus-realty.com/wp-content/uploads/2024/07/William-Tome.webp'">
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-bold text-black">William Vincent Tomé</h3>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-accent block mt-0.5">Sales Associate</span>
+          </div>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            After more than a decade in New York City real estate, William now represents buyers, sellers, and investors across Palm Beach County.
+          </p>
+          <div class="oc-team-contact">
+            <a href="tel:+19175743537">917-574-3537</a>
+            <a href="mailto:william@oculus-realty.com">william@oculus-realty.com</a>
+          </div>
+        </div>
+
+        <!-- Raymond Hawkins -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm p-6 text-center flex flex-col gap-4 hover:border-brand-accent/60 transition-all group">
+          <div class="w-36 h-36 mx-auto rounded-full overflow-hidden border-2 border-brand-accent/50 shadow-inner group-hover:scale-105 transition-transform duration-300">
+            <img src="assets/raymond-hawkins.webp" alt="Raymond Hawkins" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://oculus-realty.com/wp-content/uploads/2026/07/Raymond-Hawkins.webp'">
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-bold text-black">Raymond Hawkins</h3>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-accent block mt-0.5">Sales Associate</span>
+          </div>
+          <div class="oc-team-contact">
+            <a href="tel:+19372198790">937-219-8790</a>
+            <a href="mailto:ray@oculus-realty.com">ray@oculus-realty.com</a>
+          </div>
+        </div>
+
+        <!-- Vera Saveljic -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm p-6 text-center flex flex-col gap-4 hover:border-brand-accent/60 transition-all group">
+          <div class="w-36 h-36 mx-auto rounded-full overflow-hidden border-2 border-brand-accent/50 shadow-inner group-hover:scale-105 transition-transform duration-300">
+            <img src="assets/new-vera-1.webp" alt="Vera Saveljic" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.src='https://oculus-realty.com/wp-content/uploads/2026/07/new-vera-1.webp'">
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-bold text-black">Vera Saveljic</h3>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-accent block mt-0.5">Sales Associate &amp; Guest Relations</span>
+          </div>
+          <div class="oc-team-contact">
+            <a href="tel:+12013547939">201-354-7939</a>
+            <a href="mailto:vera@oculus-realty.com">vera@oculus-realty.com</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <dialog id="tour-inquiry-dialog" class="oc-inquiry-dialog" aria-labelledby="tour-inquiry-dialog-title" aria-describedby="tour-inquiry-dialog-intro">
+    <button type="button" class="oc-inquiry-close" data-inquiry-close aria-label="Close inquiry form" autofocus>×</button>
+    <form class="oc-inquiry" name="private-tour" method="POST" action="/api/inquiry"><h3 id="tour-inquiry-dialog-title">Request a Private Tour</h3>
+      <p id="tour-inquiry-dialog-intro">Book an in-person walkthrough or a live FaceTime tour.</p>
+      <p class="oc-inquiry-context" data-inquiry-context hidden></p>
+      <input type="hidden" name="form-name" value="private-tour">
+      <input type="hidden" name="listing" value="Nautilus 220">
+      <p hidden><label>Leave empty<input name="bot-field"></label></p>
+      <div class="oc-fields">
+        <label>Full name<input name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Phone<input type="tel" name="phone" autocomplete="tel" required></label>
+        <label>Preferred tour date<input type="date" name="tour-date"></label>
+      </div>
+      <label>Questions or preferences<textarea name="message" rows="1"></textarea></label>
+      <p>By submitting, you agree that Oculus Realty may contact you about your inquiry. Dates and availability are subject to confirmation.</p>
+      <button type="submit">Submit</button>
+    </form>
+  </dialog>
+
+  <dialog id="rental-inquiry-dialog" class="oc-inquiry-dialog" aria-labelledby="rental-inquiry-dialog-title">
+    <button type="button" class="oc-inquiry-close" data-inquiry-close aria-label="Close inquiry form" autofocus>×</button>
+    <form class="oc-inquiry" name="rental-availability" method="POST" action="/api/inquiry"><h3 id="rental-inquiry-dialog-title">Check Rental Availability</h3>
+      <p class="oc-inquiry-context" data-inquiry-context hidden></p>
+      <input type="hidden" name="form-name" value="rental-availability">
+      <input type="hidden" name="listing" value="Nautilus 220">
+      <p hidden><label>Leave empty<input name="bot-field"></label></p>
+      <div class="oc-fields">
+        <label>Full name<input name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Phone<input type="tel" name="phone" autocomplete="tel" required></label>
+        <label>Stay type<select name="stay-type" required><option value="">Select seasonal or annual</option><option>Seasonal</option><option>Annual</option></select></label>
+        <div class="oc-rental-dates">
+          <label>Move-in date<input type="date" name="start-date" required></label>
+          <label>Move-out date<input type="date" name="end-date" required></label>
+        </div>
+      </div>
+      <label>Questions or preferences<textarea name="message" rows="1"></textarea></label>
+      <p>By submitting, you agree that Oculus Realty may contact you about your inquiry. Dates and availability are subject to confirmation.</p>
+      <button type="submit">Submit</button>
+    </form>
+  </dialog>
+
+  <!-- ========================================================================= -->
+  <!-- VIDEO PLAYER MODAL (4K DRONE & OFFICIAL YOUTUBE TOURS)                    -->
+  <!-- ========================================================================= -->
+  <div id="video-modal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="max-w-4xl w-full bg-slate-950 rounded-2xl overflow-hidden shadow-2xl relative border border-slate-800">
+      
+      <!-- Header -->
+      <div class="p-4 bg-slate-950 flex items-center justify-between text-white border-b border-slate-800">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-red-500 animate-pulse"></span>
+          <span id="video-modal-title" class="font-serif text-lg font-bold">Video player</span>
+        </div>
+        <button onclick="closeVideoModal()" class="w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-white flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Player Frame -->
+      <div id="video-player-container" class="relative w-full bg-black">
+        <!-- Rendered dynamically via JS -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- SITE FOOTER                                                               -->
+  <footer class="bg-black text-white pt-16 pb-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Col 1: Brand Info -->
+        <div class="space-y-4">
+          <img src="assets/oculus-realty-logo-white-horiz.svg" alt="Oculus Realty" class="h-10 w-auto object-contain" onerror="this.onerror=null; this.src='https://oculus-realty.com/wp-content/uploads/2023/03/Oculus-Realty-Logo-White-Horiz.svg'">
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Oculus Realty is a boutique real estate brokerage headquartered in the Palm Beaches, specializing in luxury waterfront developments and on-site sales at Nautilus 220.
+          </p>
+          <div class="text-xs text-brand-accent space-y-0.5">
+            <span class="font-bold block">Kate Haueisen, Broker of Record & VP of Sales</span>
+          </div>
+        </div>
+
+        <!-- Col 2: Locations -->
+        <div class="space-y-3">
+          <h4 class="font-serif text-lg font-bold text-white">Sales Office</h4>
+          <address class="not-italic text-xs text-slate-400 leading-relaxed">
+            Oculus Realty Sales Office<br>
+            220 Lake Shore Drive, Suite 103<br>
+            Lake Park, FL 33403
+          </address>
+          <div class="pt-2 text-xs space-y-1 text-slate-400">
+            <a href="tel:+15618679795" class="block hover:text-brand-accent transition-colors">(561) 867-9795</a>
+            <a href="mailto:info@oculus-realty.com" class="block hover:text-brand-accent transition-colors">info@oculus-realty.com</a>
+          </div>
+        </div>
+
+        <!-- Col 3: Quick Links -->
+        <div class="space-y-3">
+          <h4 class="font-serif text-lg font-bold text-white">Quick Navigation</h4>
+          <ul class="oc-site-map text-xs space-y-2 text-slate-400">
+            <li><a href="about.html" class="hover:text-brand-accent transition-colors">About Oculus Realty</a></li>
+            <li><a href="https://nautilus-220.vercel.app/" class="hover:text-brand-accent transition-colors">Nautilus 220</a></li>
+            <li><a href="#video-tour-section" class="hover:text-brand-accent transition-colors">Residence Tours</a></li>
+            <li><a href="?market=sale#portfolio" onclick="setPortfolioMarketMode('sale')" class="hover:text-brand-accent transition-colors">Buy</a></li>
+            <li><a href="?market=rent#portfolio" onclick="setPortfolioMarketMode('rent')" class="hover:text-brand-accent transition-colors">Rent</a></li>
+            <li><a href="#team-section" class="hover:text-brand-accent transition-colors">Team</a></li>
+            <li><a href="sitemap.html" class="hover:text-brand-accent transition-colors">Site Map</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Disclaimer & Licensing -->
+        <div class="space-y-3">
+          <h4 class="font-serif text-lg font-bold text-white">Equal Housing</h4>
+          <div class="mls-brokerage-legal text-xs text-slate-400 leading-relaxed space-y-2">
+            <p>Listing information is provided by Beaches MLS, Inc. for personal, non-commercial use and may not be used for any purpose other than identifying prospective properties consumers may be interested in purchasing. Data is deemed reliable but not guaranteed</p>
+      <p>Oculus Realty LLC | Licensed Florida Real Estate Brokerage<br>220 Lake Shore Drive, Suite 103, Lake Park, FL 33403<br>Florida License No: CQ1067376<br>Equal Housing Opportunity · <a href="https://oculus-realty.com/fair-housing-statement/" style="text-decoration:underline;text-underline-offset:.2em">Fair Housing Statement</a></p>
+          </div>
+          <div class="pt-2 text-[10px] text-slate-500">
+            Oculus Realty LLC · Forest Development LLC · Nautilus 220
+          </div>
+          <div class="text-[10px] text-slate-600">
+            &copy; 2026 Oculus Realty LLC. All Rights Reserved.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- JAVASCRIPT APPLICATION CORE                                               -->
+  <!-- ========================================================================= -->
+  <script>
+    // -------------------------------------------------------------
+    // DATA STORE: 11 BUY LISTINGS (https://oculus-realty.com/listings/buy/)
+    // -------------------------------------------------------------
+    const portfolioListings = [
+      { id: 'n-1001', slug: 'n-1001', floor: 10, cat: 'north', featured: true, title: 'North Tower Residence 1001', address: '220 Lake Shore Dr #N1001, Lake Park, FL', price: '$2,955,000', priceNum: 2955000, beds: 3, baths: 3.5, sqft: 2868, img: "assets/listings/curated/n-1001/JJL8568.webp", imageCaption: "Living room", imageKind: "photo", tag: '3 Bed + Den', view: 'Northeast Intracoastal & Ocean', page: 'listing-n-1001.html' },
+      { id: 'n-1609', slug: 'n-1609', floor: 16, cat: 'north', featured: false, title: 'North Tower Residence 1609', address: '220 Lake Shore Dr #N1609, Lake Park, FL', price: '$1,480,000', priceNum: 1480000, beds: 2, baths: 2.5, sqft: 2100, img: "assets/listings/curated/n-1609/JJL2399-2.webp", imageCaption: "Kitchen and living area", imageKind: "photo", tag: '2 Bed', view: 'North Marina Basin & Intracoastal', page: 'listing-n-1609.html' },
+      { id: 'n-2111', slug: 'n-2111', cat: 'north', floor: 21, residenceNumber: '2111', featured: true, title: 'North Tower Residence 2111 · 3 beds / 3.5 baths', address: '220 Lake Shore Dr #N2111, Lake Park, FL', price: '$4,150,000', priceNum: 4150000, beds: 3, baths: 3.5, sqft: 3960, img: "assets/listings/curated/n-2111/JJL9098-3.webp", imageCaption: "Terrace", imageKind: "photo", tag: '3 beds / 3.5 baths', view: 'Panoramic High-Elevation Ocean', page: 'listing-n-2111.html' },
+      { id: 'h-303', slug: 'h-303', floor: 3, cat: 'harbor', featured: false, title: 'Harborside Villa 303', address: '220 Lake Shore Dr #H303, Lake Park, FL', price: '$1,995,000', priceNum: 1995000, beds: 2, baths: 2.5, sqft: 2660, img: "assets/listings/curated/h-303/N220_Unit-L_Cam007_Terrace_e.webp", imageCaption: "Terrace · floor plan rendering", imageKind: "rendering", tag: 'Harborside', view: 'Direct Marina Superyacht Basin', page: 'listing-h-303.html' },
+      { id: 's-1412', slug: 's-1412', floor: 14, cat: 'south', featured: true, title: 'South Tower Residence 1412', address: '220 Lake Shore Dr #S1412, Lake Park, FL', price: '$4,395,000', priceNum: 4395000, beds: 3, baths: 3.5, sqft: 4160, img: "assets/listings/curated/s-1412/JJL1355.webp", imageCaption: "Terrace", imageKind: "photo", tag: 'Corner Panorama', view: 'Lake Worth Inlet & Atlantic Ocean', page: 'listing-s-1412.html' },
+      { id: 'n-1911', slug: 'n-1911', floor: 19, cat: 'north', featured: false, title: 'North Tower Residence 1911', address: '220 Lake Shore Dr #N1911, Lake Park, FL', price: '$2,195,000', priceNum: 2195000, beds: 2, baths: 1.5, sqft: 2200, img: "assets/listings/curated/n-1911/N220_Unit-A.06_Cam007_Terrace-2.webp", imageCaption: "Terrace · floor plan rendering", imageKind: "rendering", tag: 'Direct Ocean', view: 'East Ocean Horizon Sunrise', page: 'listing-n-1911.html' },
+      { id: 'n-1111', slug: 'n-1111', floor: 11, cat: 'north', featured: false, title: 'North Tower Residence 1111', address: '220 Lake Shore Dr #N1111, Lake Park, FL', price: '$1,550,000', priceNum: 1550000, beds: 2, baths: 2.5, sqft: 2070, img: "assets/listings/curated/n-1111/plan-rendering-1.jpg", imageCaption: "Kitchen · A.06 floor plan rendering", imageKind: "rendering", tag: 'Marina Sunrise', view: 'East Marina Basin Overlook', page: 'listing-n-1111.html' },
+      { id: 's-1202', slug: 's-1202', floor: 12, cat: 'south', featured: false, title: 'South Tower Residence 1202', address: '220 Lake Shore Dr #S1202, Lake Park, FL', price: '$2,095,000', priceNum: 2095000, beds: 2, baths: 2.5, sqft: 2380, img: "assets/listings/curated/s-1202/plan-rendering-1.jpg", imageCaption: "Kitchen · E floor plan rendering", imageKind: "rendering", renderingPlan: "E", tag: 'South Vista', view: 'Intracoastal & City Lights', page: 'listing-s-1202.html' },
+      { id: 's-908', slug: 's-908', floor: 9, cat: 'south', featured: false, title: 'South Tower Residence 908', address: '220 Lake Shore Dr #S908, Lake Park, FL', price: '$2,195,000', priceNum: 2195000, beds: 3, baths: 3.5, sqft: 2780, img: "assets/listings/curated/s-908/plan-rendering-1.jpg", imageCaption: "Kitchen · G.04 floor plan rendering", imageKind: "rendering", renderingPlan: "G.04", tag: '3 Bed + Den', view: 'Marina Basin & Intracoastal', page: 'listing-s-908.html' },
+      { id: 'n-2219', slug: 'n-2219', cat: 'north', floor: 22, residenceNumber: '2219', featured: true, title: 'North Tower Residence 2219 · 2 beds / 2.5 baths', address: '220 Lake Shore Dr #N2219, Lake Park, FL', price: '$1,750,000', priceNum: 1750000, beds: 2, baths: 2.5, sqft: 2320, img: "assets/listings/curated/n-2219/plan-rendering-1.jpg", imageCaption: "Kitchen · A.10 floor plan rendering", imageKind: "rendering", renderingPlan: "A.10", tag: '2 beds / 2.5 baths', view: 'Sunset & Intracoastal Vista', page: 'listing-n-2219.html' }
+    ];
+
+    // -------------------------------------------------------------
+    // DATA STORE: 14 OFFICIAL LEASE LISTINGS (https://oculus-realty.com/listings/rent/)
+    // -------------------------------------------------------------
+    const rentalListings = [
+      { id: 'rent-n-2417', slug: 'rent-n-2417', unitCode: 'N-2417', cat: 'north', floor: 24, residenceNumber: '2417', tower: 'North Tower', featured: true, title: 'North Tower Residence 2417', address: '220 Lake Shore Dr #N2417, Lake Park, FL', price: '$12,000/mo', priceNum: 12000, rate_ann_unf: '$12,000', rate_sea_furn: '$16,000', beds: 2, baths: '2.5', sqft: 1737, img: "assets/listings/curated/n-2417/N220_Unit-A.09_Cam001_Kitchen.webp", imageCaption: "Kitchen · floor plan rendering", imageKind: "rendering", tag: 'Lease', view: 'East / Northeast · Marina & Ocean Panorama', page: 'listing-rent-n-2417.html' },
+      { id: 'rent-n-1801', slug: 'rent-n-1801', floor: 18, unitCode: 'N-1801', cat: 'north', tower: 'North Tower', featured: true, title: 'North Tower Residence 1801', address: '220 Lake Shore Dr #N1801, Lake Park, FL', price: '$20,000/mo', priceNum: 20000, rate_ann_unf: '$20,000', rate_sea_furn: '$23,000', beds: 3, baths: '3', sqft: 2868, img: "assets/listings/curated/n-1801/plan-rendering-1.jpg", imageCaption: "Dining area · B.01 floor plan rendering", imageKind: "rendering", tag: 'For Lease', view: 'East / Northeast · Marina & Ocean Panorama', page: 'listing-rent-n-1801.html' },
+      { id: 'rent-s-2302', slug: 'rent-s-2302', unitCode: 'S-2302', cat: 'south', floor: 23, residenceNumber: '2302', tower: 'South Tower', featured: false, title: 'South Tower Residence 2302', address: '220 Lake Shore Dr #S2302, Lake Park, FL', price: '$17,000/mo', priceNum: 17000, rate_ann_unf: '$17,000', rate_sea_furn: '$23,000', beds: 2, baths: '2.5', sqft: 2426, img: "assets/listings/curated/s-2302/walkthrough-12.jpg", imageCaption: "Kitchen · from the residence walkthrough", imageKind: "still", tag: 'Lease', view: 'East / Southeast · Intracoastal & Marina Panorama', page: 'listing-rent-s-2302.html' },
+      { id: 'rent-n-803', slug: 'rent-n-803', floor: 8, unitCode: 'N-803', cat: 'north', tower: 'North Tower', featured: false, title: 'North Tower Residence 803', address: '220 Lake Shore Dr #N803, Lake Park, FL', price: '$18,000/mo', priceNum: 18000, rate_ann_unf: '$18,000', rate_sea_furn: '$24,000', beds: 2, baths: '2.5', sqft: 2918, img: "assets/listings/curated/n-803/N220_Unit-B.02_Terrace_e.webp", imageCaption: "Terrace · floor plan rendering", imageKind: "rendering", tag: 'For Lease', view: 'East / Northeast · Marina & Ocean Panorama', page: 'listing-rent-n-803.html' },
+      { id: 'rent-n-2201', slug: 'rent-n-2201', floor: 22, unitCode: 'N-2201', cat: 'north', tower: 'North Tower', featured: false, title: 'North Tower Residence 2201', address: '220 Lake Shore Dr #N2201, Lake Park, FL', price: '$22,000/mo', priceNum: 22000, rate_ann_unf: '$22,000', rate_sea_furn: '$24,000', beds: 3, baths: '3', sqft: 2868, img: "assets/listings/curated/n-2201/plan-rendering-1.jpg", imageCaption: "Living area · B.01 floor plan rendering", imageKind: "rendering", tag: 'For Lease', view: 'East / Northeast · Marina & Ocean Panorama', page: 'listing-rent-n-2201.html' },
+      { id: 'rent-s-lph2304', slug: 'rent-s-lph2304', unitCode: 'S-LPH2304', cat: 'south', floor: 23, residenceNumber: '2304', tower: 'South Tower', featured: false, title: 'South Tower Residence 2304', address: '220 Lake Shore Dr #SLPH2304, Lake Park, FL', price: '$18,000/mo', priceNum: 18000, rate_ann_unf: '$18,000', rate_sea_furn: '$24,000', beds: 2, baths: '2.5', sqft: 2027, img: "assets/listings/curated/s-lph2304/plan-rendering-1.jpg", imageCaption: "Living area · F.02 floor plan rendering", imageKind: "rendering", tag: 'Lease', view: 'East / Southeast · Intracoastal & Marina Panorama', page: 'listing-rent-s-lph2304.html' },
+      { id: 'rent-s-lph2306', slug: 'rent-s-lph2306', unitCode: 'S-LPH2306', cat: 'south', floor: 23, residenceNumber: '2306', tower: 'South Tower', featured: false, title: 'South Tower Residence 2306', address: '220 Lake Shore Dr #SLPH2306, Lake Park, FL', price: '$35,000/mo', priceNum: 35000, rate_ann_unf: '$35,000', rate_sea_furn: '$38,000', beds: 3, baths: '3.5', sqft: 3598, img: "assets/listings/curated/s-lph2306/N220_Unit-LPH-G_Cam008_Terrace001.webp", imageCaption: "Terrace · floor plan rendering", imageKind: "rendering", tag: 'Lease', view: 'East / Southeast · Intracoastal & Marina Panorama', page: 'listing-rent-s-lph2306.html' },
+      { id: 'rent-s-1412', slug: 'rent-s-1412', floor: 14, unitCode: 'S-1412', cat: 'south', tower: 'South Tower', featured: false, title: 'South Tower Residence 1412', address: '220 Lake Shore Dr #S1412, Lake Park, FL', price: '$26,000/mo', priceNum: 26000, rate_ann_unf: '$26,000', rate_sea_furn: '$30,000', beds: 3, baths: '3.5', sqft: 4201, img: "assets/listings/curated/s-1412/walkthrough-12.jpg", imageCaption: "Living room · from the residence walkthrough", imageKind: "still", tag: 'For Lease', view: 'East / Southeast · Intracoastal & Marina Panorama', page: 'listing-rent-s-1412-rent.html' },
+      { id: 'rent-n-907', slug: 'rent-n-907', floor: 9, unitCode: 'N-907', cat: 'north', tower: 'North Tower', featured: false, title: 'North Tower Residence 907', address: '220 Lake Shore Dr #N907, Lake Park, FL', price: '$12,000/mo', priceNum: 12000, rate_ann_unf: '$12,000', rate_sea_furn: '$16,000', beds: 2, baths: '2.5', sqft: 2055, img: "assets/listings/curated/n-907/N220_Unit-D_Balcony_002_e-1.webp", imageCaption: "Balcony · floor plan rendering", imageKind: "rendering", tag: 'For Lease', view: 'East / Northeast · Marina & Ocean Panorama', page: 'listing-rent-n-907.html' },
+      { id: 'rent-n-1517', slug: 'rent-n-1517', floor: 15, unitCode: 'N-1517', cat: 'north', tower: 'North Tower', featured: false, title: 'North Tower Residence 1517', address: '220 Lake Shore Dr #N1517, Lake Park, FL', price: '$10,000/mo', priceNum: 10000, rate_ann_unf: '$10,000', rate_sea_furn: '$14,000', beds: 2, baths: '2.5', sqft: 1795, img: "assets/listings/curated/n-1517/1_008__dsc6255.webp", imageCaption: "Kitchen", imageKind: "photo", tag: 'For Lease', view: 'East / Northeast · Marina & Ocean Panorama', page: 'listing-rent-n-1517.html' }
+    ];
+
+    // -------------------------------------------------------------
+    // STATE
+    // -------------------------------------------------------------
+    let activeRendition = 'cinematic';
+    let activeBedroomCount = 0;
+    let activePortfolioMarket = 'sale';
+
+    // -------------------------------------------------------------
+    // INITIALIZATION
+    // -------------------------------------------------------------
+    document.addEventListener('DOMContentLoaded', () => {
+      initScrollProgress();
+      initScrollObserver();
+      initParallax();
+
+      const initialMarket = new URLSearchParams(location.search).get('market');
+      setPortfolioMarketMode(initialMarket === 'rent' ? 'rent' : 'sale');
+
+      setRendition('cinematic');
+    });
+
+    // -------------------------------------------------------------
+    // SMOOTH SCROLL PROGRESS BAR
+    // -------------------------------------------------------------
+    function initScrollProgress() {
+      window.addEventListener('scroll', () => {
+        const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = (winScroll / height) * 100;
+        const bar = document.getElementById('scroll-progress-bar');
+        if (bar) bar.style.width = scrolled + '%';
+      });
+    }
+
+    // -------------------------------------------------------------
+    // INTERSECTION OBSERVER FOR DOWN-PAGE SMOOTH REVEAL ANIMATIONS
+    // -------------------------------------------------------------
+    function initScrollObserver() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.reveal-on-scroll, .reveal-scale').forEach(el => {
+        observer.observe(el);
+      });
+    }
+
+    // -------------------------------------------------------------
+    // AMBIENT PARALLAX DRIFT (FOR CINEMATIC MOTION)
+    // -------------------------------------------------------------
+    let parallaxTicking = false;
+    function initParallax() {
+      const raf = (typeof window !== 'undefined' && window.requestAnimationFrame) ? window.requestAnimationFrame : setTimeout;
+      window.addEventListener('scroll', () => {
+        if (!parallaxTicking) {
+          raf(() => {
+            if (activeRendition === 'cinematic') {
+              const scrolled = window.pageYOffset || (document.documentElement && document.documentElement.scrollTop) || 0;
+              document.querySelectorAll('.parallax-layer').forEach(layer => {
+                const speed = parseFloat(layer.getAttribute('data-parallax-speed') || '0.1');
+                layer.style.transform = `translate3d(0, ${scrolled * speed}px, 0)`;
+              });
+            }
+            parallaxTicking = false;
+          });
+          parallaxTicking = true;
+        }
+      }, { passive: true });
+    }
+
+    // -------------------------------------------------------------
+    // RENDITION SWITCHER (STRICTLY OBSIDIAN NIGHTS & CINEMATIC MOTION)
+    // -------------------------------------------------------------
+    let renditionAnimTimer = null;
+    function setRendition(mode = 'cinematic') {
+      if (renditionAnimTimer) clearTimeout(renditionAnimTimer);
+      activeRendition = 'cinematic';
+      
+      // Update body class
+      document.body.classList.add('rendition-cinematic');
+
+      // Update progress bar gradient for Ocean Breeze
+      const progressBar = document.getElementById('scroll-progress-bar');
+      if (progressBar) {
+        progressBar.style.background = '#097cab';
+      }
+
+      // Ensure hero-cinematic is visible and trigger entrance animations
+      const el = document.getElementById('hero-cinematic');
+      if (el) {
+        el.classList.remove('hidden');
+        el.querySelectorAll('.reveal-on-scroll, .reveal-scale').forEach(target => {
+          target.classList.remove('is-visible');
+        });
+        renditionAnimTimer = setTimeout(() => {
+          el.querySelectorAll('.reveal-on-scroll, .reveal-scale').forEach(target => {
+            target.classList.add('is-visible');
+          });
+        }, 60);
+      }
+    }
+
+    // -------------------------------------------------------------
+    // TOWER & STACKING PLAN LOGIC
+    // -------------------------------------------------------------
+    // -------------------------------------------------------------
+    // PORTFOLIO MARKET MODE (FOR SALE VS FOR LEASE)
+    // -------------------------------------------------------------
+    function setPortfolioMarketMode(mode) {
+      activePortfolioMarket = mode;
+      document.getElementById('sale-list-inquiry').hidden = mode === 'rent';
+      document.getElementById('rent-list-inquiry').hidden = mode !== 'rent';
+      document.getElementById('rent-price-note').hidden = mode !== 'rent';
+      const btnSale = document.getElementById('btn-market-sale');
+      const btnRent = document.getElementById('btn-market-rent');
+      const caption = document.getElementById('market-mode-caption');
+
+      if (mode === 'rent') {
+        if (btnRent) btnRent.className = 'px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-brand-accent text-white shadow-md flex items-center gap-2';
+        if (btnSale) btnSale.className = 'px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all text-slate-700 hover:text-brand-accent flex items-center gap-2';
+        if (caption) caption.textContent = 'Annual and Seasonal Rentals';
+      } else {
+        if (btnSale) btnSale.className = 'px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-brand-accent text-white shadow-md flex items-center gap-2';
+        if (btnRent) btnRent.className = 'px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all text-slate-700 hover:text-brand-accent flex items-center gap-2';
+        if (caption) caption.textContent = 'Move-In Residences for Sale';
+      }
+      filterPortfolio();
+    }
+
+    function setPortfolioBedrooms(count) {
+      activeBedroomCount = count;
+      document.querySelectorAll('#portfolio [data-bedroom-count]').forEach(button => {
+        const selected = Number(button.dataset.bedroomCount) === count;
+        button.setAttribute('aria-pressed', String(selected));
+        const base = 'portfolio-tab px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-all';
+        button.className = selected
+          ? base + ' active bg-brand-accent text-white shadow-sm'
+          : base + ' text-slate-700 hover:text-brand-accent bg-white';
+      });
+      filterPortfolio();
+    }
+
+    function filterPortfolio() {
+      const searchInput = document.getElementById('portfolio-search');
+      const sortSelect = document.getElementById('portfolio-sort');
+      const search = (searchInput && searchInput.value || '').toLowerCase().trim();
+      const sort = sortSelect ? sortSelect.value : 'featured';
+
+      const sourceListings = (activePortfolioMarket === 'rent') ? rentalListings : portfolioListings;
+
+      const items = sourceListings.filter(item => {
+        if (activeBedroomCount && Number(item.beds) !== activeBedroomCount) return false;
+        return !search ||
+          item.title.toLowerCase().includes(search) ||
+          item.address.toLowerCase().includes(search) ||
+          (item.view && item.view.toLowerCase().includes(search)) ||
+          (item.tag && item.tag.toLowerCase().includes(search)) ||
+          (item.unitCode && item.unitCode.toLowerCase().includes(search)) ||
+          (item.id && item.id.toLowerCase().includes(search)) ||
+          (item.beds && `${item.beds} bed`.includes(search));
+      });
+
+      if (sort === 'price-desc') {
+        items.sort((a, b) => b.priceNum - a.priceNum);
+      } else if (sort === 'price-asc') {
+        items.sort((a, b) => a.priceNum - b.priceNum);
+      } else if (sort === 'size-desc') {
+        items.sort((a, b) => b.sqft - a.sqft);
+      } else if (sort === 'featured') {
+        items.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+      }
+
+      renderPortfolio(items);
+    }
+
+    function formatSaleBadgePrice(item) {
+      if (item.priceNum < 1_000_000 || !Number.isFinite(item.priceNum)) return item.price;
+      // Display the lower tenth of a million while keeping the original asking price available.
+      const millions = Math.floor(item.priceNum / 100_000) / 10;
+      return `$${millions.toFixed(1)}M`;
+    }
+
+    function renderPortfolio(items) {
+      if (!items) {
+        items = (activePortfolioMarket === 'rent') ? rentalListings : portfolioListings;
+      }
+      const grid = document.getElementById('portfolio-grid');
+      if (!grid) return;
+      grid.innerHTML = '';
+
+      if (items.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full py-16 text-center text-slate-700">
+            <i class="fa-solid fa-house-chimney-crack text-3xl mb-3 text-slate-700 block"></i>
+            <p class="font-serif text-lg font-bold text-black">No residences match your search criteria.</p>
+            <p class="text-xs text-slate-700 mt-1">Try selecting All Residences or changing your search.</p>
+          </div>
+        `;
+        return;
+      }
+
+      items.forEach((item, idx) => {
+        const card = document.createElement('div');
+        const staggerClass = `reveal-stagger-${(idx % 4) + 1}`;
+        card.className = `oc-portfolio-card rounded-2xl overflow-hidden group border border-slate-200 flex flex-col justify-between reveal-on-scroll ${staggerClass} is-visible`;
+        
+        const isLease = activePortfolioMarket === 'rent' || !!item.rateNum;
+        if (!isLease) card.classList.add('oc-sale-listing-card');
+        const buttonText = isLease ? 'View Lease' : 'View Residence';
+        const ratesSub = (isLease && item.rate_sea_furn) ? `
+          <div class="oc-rental-rates pt-2 border-t border-slate-200 mt-2">
+            <div><span>Annual unfurnished</span><strong>${item.rate_ann_unf}/mo</strong></div>
+            <div><span>Seasonal furnished</span><strong>${item.rate_sea_furn}/mo</strong></div>
+          </div>
+        ` : '';
+
+        const bedBathLabel = `${item.beds} ${Number(item.beds) === 1 ? 'bed' : 'beds'} / ${item.baths} ${Number(item.baths) === 1 ? 'bath' : 'baths'}`;
+        card.innerHTML = `
+          <div>
+            <div class="h-60 overflow-hidden relative bg-slate-950 oc-listing-media">
+              <a href="${item.page || '#'}">
+                <img src="${item.img}" alt="${item.imageCaption}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              </a>
+              ${item.imageKind === 'rendering' ? '<span class="absolute bottom-3 left-3 max-w-[55%] rounded bg-black/80 px-2 py-1 text-[11px] text-white">Floor plan rendering</span>' : ''}
+              <span class="absolute bottom-3 right-3 bg-brand-accent text-white ${isLease ? 'oc-rental-price-badge' : 'oc-sale-card-price'} font-serif font-bold px-3 py-1 rounded-full shadow-md" title="${item.price}">
+                ${isLease
+                  ? `<span>${item.price.replace(/\/mo$/, '')}</span><span class="oc-rental-badge-period">/mo</span>`
+                  : `<span aria-hidden="true">${formatSaleBadgePrice(item)}</span><span class="sr-only">${item.price}</span>`}
+              </span>
+            </div>
+            <div class="p-5 space-y-2">
+              ${item.imageKind === 'building' || item.imageKind === 'still'
+                ? `<p class="sr-only">${item.imageCaption}${item.renderingPlan ? " · Floor plan renderings" : ""}</p>`
+                : ''}
+              <h3 class="font-serif text-xl font-bold text-black group-hover:text-brand-accent transition-colors">
+                <a href="${item.page || '#'}" aria-label="${item.title} — ${bedBathLabel}, ${item.sqft.toLocaleString()} square feet">${bedBathLabel}<span class="oc-card-sqft"> · ${item.sqft.toLocaleString()} SF</span></a>
+              </h3>
+              <p class="text-xs text-slate-700 flex items-center gap-1">
+                <i class="fa-solid fa-location-dot text-brand-accent"></i>
+                <span>${item.residenceNumber ? item.address.replace(/#([NS])(?:LPH|PH)?(?=\d)/, '#') : item.address}${item.floor ? ` · ${item.floor}${item.floor % 100 >= 11 && item.floor % 100 <= 13 ? 'th' : ({1: 'st', 2: 'nd', 3: 'rd'}[item.floor % 10] || 'th')} floor` : ''}</span>
+              </p>
+              ${ratesSub}
+${isLease ? '<div class="oc-rental-meta">Lease terms: Annual or Seasonal<br>Move-in date: Contact us for current availability</div>' : ''}
+            </div>
+          </div>
+          <div class="oc-listing-actions ${isLease ? 'p-5 pt-0 flex flex-wrap gap-2' : 'oc-listing-actions-sale'}">
+            <a href="${item.page || '#'}" class="flex-1 py-2.5 rounded-xl bg-brand-accent text-white font-bold text-xs uppercase tracking-wider shadow-md transition-all text-center flex items-center justify-center gap-1.5">
+              <span>${buttonText}</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </a>
+            <button type="button" class="oc-inquiry-trigger" data-inquiry-open aria-haspopup="dialog" aria-controls="${isLease ? 'rental-inquiry-dialog' : 'tour-inquiry-dialog'}">
+              ${isLease ? 'Check Rental Availability' : 'Request a Private Tour'}
+            </button>
+          </div>
+        `;
+        card.querySelector('[data-inquiry-open]').dataset.inquiryListing = item.title;
+        grid.appendChild(card);
+      });
+    }
+
+    // -------------------------------------------------------------
+    // VIDEO PLAYER MODAL (REAL 4K MP4 & YOUTUBE WALKTHROUGHS)
+    // -------------------------------------------------------------
+    function openVideoPlayerModal(type) {
+      const options = {
+        amenities: ['Sky Oasis · Amenity Tour', 'amenity-tour.mp4'],
+        'residence-1001': ['Residence 1001 Tour', 'residence-1001.mp4'],
+        'residence-1412': ['Residence 1412 Tour', 'residence-1412.mp4'],
+        'residence-2111': ['Residence 2111 Tour', 'residence-2111.mp4'],
+        'residence-2302': ['Residence 2302 Tour', 'residence-2302.mp4']
+      };
+      const selected = options[type];
+      if (!selected) return;
+
+      const modal = document.getElementById('video-modal');
+      const container = document.getElementById('video-player-container');
+      const player = document.createElement('video');
+      player.controls = true;
+      player.playsInline = true;
+      player.className = 'block w-full max-h-[72dvh] aspect-video object-contain';
+      player.src = 'assets/tours/' + selected[1];
+      document.getElementById('video-modal-title').textContent = selected[0];
+      container.replaceChildren(player);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      player.play().catch(() => {});
+    }
+
+    function closeVideoModal() {
+      const modal = document.getElementById('video-modal');
+      const container = document.getElementById('video-player-container');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+      if (container) container.innerHTML = '';
+    }
+
+    // Close the video on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeVideoModal();
+
+      }
+    });
+  </script>
+<script src="assets/inquiries.js"></script>
+</body>
+</html>

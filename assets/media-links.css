@@ -1,0 +1,30 @@
+.oc-media-residences {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.oc-nautilus-page .closing a.oc-media-residences {
+  border: 0;
+  padding: 0;
+}
+.oc-media-residences:focus-visible {
+  outline: 3px solid #71c6ec;
+  outline-offset: -5px;
+}
+.oc-nautilus-page .rhythm-video-toggle,
+.oc-nautilus-page .closing-glass {
+  z-index: 2;
+}
+.oc-nautilus-page .closing-glass {
+  position: relative;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .oc-media-residences {
+    cursor: pointer;
+  }
+  .oc-nautilus-page :is(.hero-image,.cinema-hero > img,.rhythm-viewport,.editorial-pool > img,.film-pool > img),
+  .oc-brand-page :is(.property-card,.oc-dining-showcase) img {
+    cursor: auto;
+  }
+}

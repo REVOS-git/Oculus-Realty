@@ -1,0 +1,589 @@
+.oc-nautilus-page .dining-logo:focus-visible {
+  outline: 2px solid var(--oc-cerulean);
+  outline-offset: 4px;
+}
+
+.oc-nautilus-page .mls-brokerage-legal {
+  flex: 0 0 100%;
+}
+
+@media (max-width: 800px) {
+  .oc-nautilus-root {
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  .oc-nautilus-page {
+    max-inline-size: 100%;
+    overflow-x: clip;
+  }
+
+  .oc-nautilus-page :is(.editorial-lockup, .cinema-lockup, .rhythm-carousel, .savor-dining-copy, .film-dining-copy) {
+    min-inline-size: 0;
+  }
+
+  .oc-nautilus-page :is(.editorial-lockup, .cinema-lockup) {
+    flex-shrink: 1;
+  }
+
+  .oc-nautilus-page .menu-button { flex-shrink: 0; }
+
+  .oc-nautilus-page :is(.header .brand, .cinema-header .n-brand) {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 1379px) {
+  .oc-nautilus-page.editorial .header nav,
+  .oc-nautilus-page.editorial .header-cta {
+    display: none;
+  }
+
+  .oc-nautilus-page.editorial .menu-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: none;
+    border: 0;
+    padding: 12px 0;
+    color: var(--oc-black);
+  }
+}
+
+@media (max-width: 1159px) {
+  .oc-nautilus-page.cinema .cinema-header nav { display: none; }
+  .oc-nautilus-page.cinema .menu-button { display: inline-flex; }
+  .oc-nautilus-page.cinema .cinema-header { flex-wrap: nowrap; }
+}
+
+/* Match the height of both logo images while preserving their aspect ratios. */
+.oc-nautilus-page.editorial {
+  --header-logo-height: clamp(31.08px, 2.6935vw, 39.37px);
+  --footer-logo-height: min(53.87px, 18vw);
+}
+
+.oc-nautilus-page.editorial .oculus-logo-link { transform: none; }
+.oc-nautilus-page.editorial .editorial-lockup .brand { min-width: 0; }
+.oc-nautilus-page.editorial :is(.editorial-lockup .brand > img, .header .oculus-logo) {
+  display: block;
+  width: auto;
+  height: var(--header-logo-height);
+}
+
+.oc-nautilus-page.editorial footer :is(.brand > img, .footer-oculus-logo) {
+  display: block;
+  width: auto;
+  height: var(--footer-logo-height);
+}
+
+@media (max-width: 600px) {
+  .oc-nautilus-page.editorial {
+    --header-logo-height: clamp(18px, calc((100vw - 156px) / 8.71), 33px);
+  }
+}
+
+@media (min-width: 1380px) {
+  .oc-nautilus-page.editorial .header { padding-inline: 3%; }
+}
+
+/* Responsive framing for property photography and footage. */
+.oc-nautilus-page:is(.editorial,.cinema) {
+  --property-media-ratio: 16 / 9;
+}
+.oc-nautilus-page:is(.editorial,.cinema) :is(.hero,.cinema-hero,.editorial-pool,.film-pool,.exterior-film) {
+  aspect-ratio: var(--property-media-ratio);
+  height: auto;
+  min-height: 0;
+  max-height: none;
+}
+.oc-nautilus-page:is(.editorial,.cinema) :is(.residence-carousel .rhythm-viewport,.rhythm-video) {
+  aspect-ratio: var(--property-media-ratio);
+}
+.oc-nautilus-page:is(.editorial,.cinema) :is(.editorial-pool,.film-pool) > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .oc-nautilus-page:is(.editorial,.cinema) {
+    --property-media-ratio: 9 / 16;
+  }
+  .oc-nautilus-page:is(.editorial,.cinema) :is(.hero,.cinema-hero) {
+    min-height: min(590px, 100svh);
+  }
+  .oc-nautilus-page:is(.editorial,.cinema) .rhythm-video {
+    width: min(100%, 440px);
+  }
+}
+
+/* Reveal navigation over the photo, and keep it available to keyboard users. */
+.oc-nautilus-page .residence-carousel :is(.rhythm-prev,.rhythm-next) {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease, background-color .2s ease;
+}
+.oc-nautilus-page .residence-carousel :is(.rhythm-prev,.rhythm-next):focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+@media (hover: hover) {
+  .oc-nautilus-page .residence-carousel .rhythm-viewport:hover :is(.rhythm-prev,.rhythm-next) {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oc-nautilus-page .residence-carousel :is(.rhythm-prev,.rhythm-next) {
+    transition: none;
+  }
+}
+
+/* Align the visible wordmarks despite the different artwork and taglines. */
+.oc-nautilus-page :is(.editorial-lockup,.cinema-lockup) {
+  align-items: center;
+}
+.oc-nautilus-page :is(.editorial-lockup > .brand,.cinema-lockup > .n-brand) {
+  display: flex;
+  align-items: center;
+  transform: translateY(2px);
+}
+
+/* The amenities film runs edge to edge below the inset copy. */
+.oc-nautilus-page:is(.editorial,.cinema) :is(.rhythm-amenities,.film-amenities) {
+  padding-inline: 0;
+  padding-bottom: 0;
+}
+.oc-nautilus-page:is(.editorial,.cinema) :is(.rhythm-amenities,.film-amenities) .lifestyle-head {
+  padding-inline: 7%;
+}
+.oc-nautilus-page:is(.editorial,.cinema) :is(.rhythm-amenities,.film-amenities) .rhythm-video {
+  width: 100%;
+}
+
+/* Let residence photography span the page while keeping the copy inset. */
+.oc-nautilus-page.editorial .residences,
+.oc-nautilus-page.cinema .film-residences {
+  grid-template-columns: minmax(0, 1fr);
+  padding-inline: 0;
+}
+.oc-nautilus-page.editorial .residences > .residence-carousel,
+.oc-nautilus-page.cinema .film-residences > .residence-carousel {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+.oc-nautilus-page.editorial .residences > .residence-copy,
+.oc-nautilus-page.cinema .film-residences > .film-copy {
+  padding-inline: 7%;
+}
+
+@media (min-width: 768px) {
+  .oc-nautilus-page.editorial .residences {
+    row-gap: 120px;
+  }
+
+  .oc-nautilus-page.editorial .residences > .residence-copy {
+    padding-block-start: 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+  .oc-nautilus-page.editorial .residences {
+    row-gap: 80px;
+  }
+}
+
+@media (min-width: 961px) {
+  .oc-nautilus-page :is(.savor-dining,.film-dining) > .dining-logo-primary {
+    align-self: start;
+    padding-top: 0;
+  }
+  .oc-nautilus-page :is(.savor-dining,.film-dining) .dining-logo-secondary {
+    width: min(100%, 400px);
+    margin-inline: 0 auto;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .oc-nautilus-page.cinema .film-pool h2 {
+      animation: cinema-waterfront-headline-color 1s linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 48%;
+    }
+    .oc-nautilus-page.cinema .film-pool h2 em {
+      color: inherit;
+    }
+  }
+}
+
+@keyframes cinema-waterfront-headline-color {
+  from { color: #fff; }
+  to { color: #71c6ec; }
+}
+
+.oc-nautilus-page footer .footer-presented {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.oc-nautilus-page footer .footer-bottom {
+  margin-block-end: 20px;
+}
+.oc-nautilus-page footer .mls-brokerage-legal {
+  flex: 0 1 64ch;
+  max-inline-size: min(100%, 64ch);
+  text-align: start;
+}
+
+/* Phone framing fixes (approved 12/16): wide interior photos in a 4:3 frame instead of the
+   tall 9:16 video frame, and dining tiles stacked full width so the photos and video aren't cut in half. */
+@media (max-width: 767px) {
+  .oc-nautilus-page:is(.editorial,.cinema) .residence-carousel .rhythm-viewport { aspect-ratio: 4 / 3; }
+  .oc-nautilus-page .dining-reveal-panels { grid-template-columns: minmax(0, 1fr); }
+  .oc-nautilus-page .dining-reveal-trigger { aspect-ratio: 3 / 2; }
+}
+
+/* Cinema pool section: the photo is wrapped in <picture> so phones get the pool aerial. */
+.film-pool > picture { display: contents; }
+.film-pool > picture > img { height: 100%; object-position: 50% 65%; }
+@media (max-width: 767px) { .film-pool > picture > img { object-position: 50% 50%; } }
+
+/* Nautilus pages: no custom Oculus logo cursor (12/16). Links keep the normal hand. */
+html .oc-nautilus-page .oc-media-residences { cursor: pointer; }
+html .oc-nautilus-page :is(.hero-image,.cinema-hero > img,.rhythm-viewport,.editorial-pool > img,.film-pool img) { cursor: auto; }
+
+/* Cinema "A little closer to everything" (12/16): all text white, columns aligned. */
+html .cinema .film-location { align-items: stretch; }
+html .cinema .film-location h2 { margin: 0; align-self: start; }
+html .cinema .film-location > div {
+  padding-top: 0;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+html .cinema .film-location > div p { margin: 0; color: #fff; }
+html .cinema .film-location .text-link { color: #fff; border-bottom-color: #fff; margin-top: 30px; }
+html .cinema .film-location a:focus-visible { outline-color: #fff; }
+@media (max-width: 767px) {
+  html .cinema .film-location > div { display: block; }
+  html .cinema .film-location .text-link { margin-top: 24px; }
+}
+
+/* Cinema (12/16): no white band between the intro and the interior carousel. */
+html .cinema .film-residences { padding-top: 0; }
+
+/* Cinema pool section (12/16): pool aerial at every screen size. */
+.film-pool > img { height: 100%; object-position: 50% 50%; }
+
+/* Cinema hero (12/16): fit any screen shape. Tablets and desktops lay the hero out top to bottom,
+   fill the screen, and grow taller only if the content needs the room, so the headline never
+   runs into the logo, labels or bottom strip. Phones keep their existing layout. */
+@media (min-width: 768px) {
+  html .oc-nautilus-page.cinema .cinema-hero {
+    aspect-ratio: auto;
+    height: auto;
+    min-height: 100svh;
+    max-height: none;
+    display: flex;
+    flex-direction: column;
+  }
+  html .oc-nautilus-page.cinema .cinema-hero > img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  html .oc-nautilus-page.cinema .hero-place { position: relative; z-index: 1; top: auto; left: auto; right: auto; margin: 28px 6% 0; }
+  html .oc-nautilus-page.cinema .cinema-title {
+    position: relative; z-index: 1; left: auto; right: auto; bottom: auto;
+    margin: auto 6% 0 10%; padding-top: 40px;
+  }
+  html .oc-nautilus-page.cinema .cinema-title h1 { font-size: clamp(64px, min(9.8vw, 16svh), 166px); }
+  html .oc-nautilus-page.cinema .film-bottom {
+    position: relative; z-index: 1; left: auto; right: auto; bottom: auto;
+    margin: 56px 6% 36px;
+  }
+}
+@media (min-width: 1700px) {
+  html .oc-nautilus-page.cinema .cinema-title { margin-left: 12%; }
+}
+
+/* Buy / Rent bar (12/16), desktop and phone. */
+.n220-dock {
+  position: fixed;
+  z-index: 120;
+  left: 50%;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, .86);
+  border: 1px solid rgba(255, 255, 255, .18);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .28);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  font-family: var(--oc-body, "Montserrat", system-ui, sans-serif);
+}
+.n220-dock a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 140px;
+  min-height: 46px;
+  padding: 0 28px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.n220-dock .n220-dock-buy { background: #097cab; color: #fff; border: 1px solid #097cab; }
+.n220-dock .n220-dock-buy:hover { background: #0a8fc4; border-color: #0a8fc4; }
+.n220-dock .n220-dock-rent { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, .7); }
+.n220-dock .n220-dock-rent:hover { background: #fff; color: #000; border-color: #fff; }
+.n220-dock a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+/* Keep page content clear of the bar and hide it while the menu is open. */
+.oc-nautilus-page footer, .oc-nautilus-page .n-footer { padding-bottom: 110px; }
+body:has(.menu-button[aria-expanded="true"]) .n220-dock { display: none; }
+@media (max-width: 767px) {
+  .n220-dock {
+    left: 0; right: 0; bottom: 0; transform: none;
+    gap: 8px;
+    padding: 10px 12px max(10px, env(safe-area-inset-bottom));
+    border-radius: 0;
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, .15);
+    background: rgba(0, 0, 0, .92);
+  }
+  .n220-dock a { flex: 1 1 0; min-width: 0; min-height: 48px; font-size: 13px; }
+  .oc-nautilus-page footer, .oc-nautilus-page .n-footer { padding-bottom: 96px; }
+}
+
+/* Editorial / Cinema switch now lives in the footer. */
+.concept-links {
+  flex-basis: 100%;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, .18);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.concept-links span { opacity: .6; margin-right: 4px; }
+.concept-links a { color: inherit; text-decoration: none; opacity: .8; padding: 4px 0; border-bottom: 1px solid transparent; }
+.concept-links a:hover { opacity: 1; }
+.concept-links a[aria-current="page"] { opacity: 1; border-bottom-color: currentColor; }
+
+/* Third button (12/16): "Schedule a Private Viewing" under Buy / Rent. */
+.n220-dock {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 26px;
+}
+.n220-dock .n220-dock-tour {
+  grid-column: 1 / -1;
+  min-height: 42px;
+  font-size: 12px;
+  letter-spacing: .14em;
+  background: #fff;
+  color: #000;
+  border: 1px solid #fff;
+}
+.n220-dock .n220-dock-tour:hover { background: #e9f4f9; border-color: #e9f4f9; }
+.oc-nautilus-page footer, .oc-nautilus-page .n-footer { padding-bottom: 160px; }
+@media (max-width: 767px) {
+  .n220-dock { border-radius: 0; gap: 8px; }
+  .n220-dock .n220-dock-tour { min-height: 44px; }
+  .oc-nautilus-page footer, .oc-nautilus-page .n-footer { padding-bottom: 150px; }
+}
+
+/* Editorial / Cinema toggle (12/16): in the MENU drawer, and in the header links on wide screens. */
+.menu-concepts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(127, 127, 127, .35);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.menu-concepts span { opacity: .65; margin-right: 6px; width: 100%; }
+.oc-nautilus-page .mobile-nav .menu-concepts a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-decoration: none;
+  opacity: .75;
+}
+.oc-nautilus-page .mobile-nav .menu-concepts a[aria-current="page"] { opacity: 1; background: #097cab; border-color: #097cab; color: #fff; }
+.nav-concepts {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid rgba(127, 127, 127, .45);
+  border-radius: 999px;
+  margin-left: 6px;
+}
+.oc-nautilus-page header nav .nav-concepts a {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  opacity: .8;
+}
+.oc-nautilus-page header nav .nav-concepts a[aria-current="page"] { background: #097cab; color: #fff; opacity: 1; }
+.oc-nautilus-page header nav .nav-concepts a:hover { opacity: 1; }
+/* Footer stays clear of the Buy / Rent bar on both pages. */
+html body footer, html body .n-footer { padding-bottom: 170px !important; }
+@media (max-width: 767px) { html body footer, html body .n-footer { padding-bottom: 160px !important; } }
+
+/* Floating buttons (12/16): no panel behind them; each button stands on its own with a soft shadow. */
+html .n220-dock {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  padding: 0;
+  gap: 10px;
+}
+html .n220-dock a { box-shadow: 0 8px 24px rgba(0, 0, 0, .28), 0 2px 6px rgba(0, 0, 0, .18); }
+html .n220-dock .n220-dock-buy { background: #097cab; border-color: #097cab; color: #fff; }
+html .n220-dock .n220-dock-rent { background: #000; border-color: #000; color: #fff; }
+html .n220-dock .n220-dock-rent:hover { background: #1a1a1a; border-color: #1a1a1a; color: #fff; }
+html .n220-dock .n220-dock-tour { background: #fff; border-color: #fff; color: #000; }
+@media (max-width: 767px) {
+  html .n220-dock {
+    left: 12px; right: 12px;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    padding: 0;
+    border-top: 0;
+    background: none;
+    gap: 8px;
+  }
+}
+
+/* All three buttons white with black text; hover turns them cerulean with white text (12/16). */
+html .n220-dock a,
+html .n220-dock .n220-dock-buy,
+html .n220-dock .n220-dock-rent,
+html .n220-dock .n220-dock-tour { background: #fff; border-color: #fff; color: #000; }
+html .n220-dock a:hover,
+html .n220-dock a:focus-visible,
+html .n220-dock .n220-dock-buy:hover,
+html .n220-dock .n220-dock-rent:hover,
+html .n220-dock .n220-dock-tour:hover { background: #097cab; border-color: #097cab; color: #fff; }
+html .n220-dock a:focus-visible { outline: 2px solid #097cab; outline-offset: 3px; }
+
+/* Menu button (12/16): three lines only, with a comfortable tap area. */
+html .oc-nautilus-page .menu-button { gap: 0; min-width: 44px; min-height: 44px; justify-content: center; align-items: center; }
+html .oc-nautilus-page .menu-button svg { width: 24px; height: 18px; }
+
+/* Buy / Rent bar restyled after nautilus-220.netlify.app, in Nautilus 220 brand colors and type (12/16):
+   navy #0C2240, light blue #6DA8C8, cool grey #F2F2F4, Public Sans. */
+html body .n220-dock {
+  left: auto;
+  right: max(24px, env(safe-area-inset-right));
+  bottom: max(24px, env(safe-area-inset-bottom));
+  transform: none;
+  display: grid;
+  grid-template-columns: auto 1fr 1fr;
+  align-items: stretch;
+  gap: 6px;
+  padding: 6px;
+  width: min(520px, calc(100vw - 48px));
+  border-radius: 17px;
+  background: rgba(12, 34, 64, .62);
+  border: 1px solid rgba(109, 168, 200, .45);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  backdrop-filter: blur(16px) saturate(1.2);
+  box-shadow: 0 14px 40px rgba(12, 34, 64, .28);
+  font-family: "Public Sans", "Montserrat", system-ui, sans-serif;
+}
+html body .n220-dock .n220-dock-prompt {
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  color: #f2f2f4;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+html body .n220-dock a,
+html body .n220-dock .n220-dock-buy,
+html body .n220-dock .n220-dock-rent,
+html body .n220-dock .n220-dock-tour {
+  min-width: 0;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 11px;
+  background: #f2f2f4;
+  color: #0c2240;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: .01em;
+  text-transform: none;
+  white-space: nowrap;
+}
+html body .n220-dock .n220-dock-tour { grid-column: 1 / -1; min-height: 40px; background: transparent; color: #f2f2f4; border: 1px solid rgba(109, 168, 200, .55); }
+html body .n220-dock a:hover,
+html body .n220-dock a:focus-visible { background: #0c2240; color: #fff; }
+html body .n220-dock .n220-dock-tour:hover,
+html body .n220-dock .n220-dock-tour:focus-visible { background: #6da8c8; border-color: #6da8c8; color: #0c2240; }
+html body .n220-dock a:focus-visible { outline: 2px solid #6da8c8; outline-offset: 2px; }
+@media (max-width: 767px) {
+  html body .n220-dock {
+    left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom));
+    width: auto;
+    grid-template-columns: 1fr 1fr;
+  }
+  html body .n220-dock .n220-dock-prompt { grid-column: 1 / -1; justify-content: center; padding: 4px 0 0; }
+}
+/* Preview tool's Layout control: move to the bottom-left so it never sits on the bar. */
+body:has(.n220-dock) .site-layout-control { left: 12px; right: auto; bottom: max(12px, env(safe-area-inset-bottom)); }
+@media (max-width: 767px) { body:has(.n220-dock) .site-layout-control { bottom: calc(max(12px, env(safe-area-inset-bottom)) + 162px); } }
+
+/* Three-line menu at every screen size (12/16): header links, tour button and the
+   Editorial / Cinema toggle all live in the menu, so wide screens reach the toggle too. */
+:is(body.oc-nautilus-page, body .oc-nautilus-page) header nav:not(.mobile-nav) { display: none !important; }
+:is(body.oc-nautilus-page, body .oc-nautilus-page) .menu-button { display: inline-flex !important; margin-left: auto; }
+@media (min-width: 768px) {
+  :is(body.oc-nautilus-page, body .oc-nautilus-page) .mobile-nav:not([hidden]) {
+    position: absolute; z-index: 60; top: 100%; right: 6%; left: auto;
+    width: min(380px, 88vw); margin-top: 8px; padding: 22px 24px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .22); border-radius: 4px;
+  }
+  :is(body.oc-nautilus-page, body .oc-nautilus-page) header { position: relative; }
+}
+@media (min-width: 768px) {
+  :is(body.oc-nautilus-page, body .oc-nautilus-page) .mobile-nav:not([hidden]) { position: fixed; top: 104px; right: 6%; margin-top: 0; }
+}
+:is(body.oc-nautilus-page, body .oc-nautilus-page) .header > .header-cta { margin-left: auto; }
+:is(body.oc-nautilus-page, body .oc-nautilus-page) .header > .header-cta + .menu-button { margin-left: 16px; }
+:is(body.oc-nautilus-page, body .oc-nautilus-page) .menu-button { background: none !important; border: 0 !important; color: inherit; }

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/listing-s-1910",
+      "destination": "/?market=sale",
+      "permanent": false
+    },
+    {
+      "source": "/listing-n-1207",
+      "destination": "/?market=sale",
+      "permanent": false
+    },
+    {
+      "source": "/listing-rent-n-lph2309",
+      "destination": "/?market=rent",
+      "permanent": true
+    },
+    {
+      "source": "/listing-rent-s-804",
+      "destination": "/?market=rent",
+      "permanent": true
+    },
+    {
+      "source": "/listing-rent-s-912",
+      "destination": "/?market=rent",
+      "permanent": true
+    },
+    {
+      "source": "/listing-rent-n-1001-rent",
+      "destination": "/listing-n-1001",
+      "permanent": true
+    },
+    {
+      "source": "/nautilus220-cinema",
+      "destination": "https://nautilus-220.vercel.app/nautilus220-cinema",
+      "permanent": true
+    },
+    {
+      "source": "/nautilus220-modern",
+      "destination": "https://nautilus-220.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/nautilus220-sources",
+      "destination": "https://nautilus-220.vercel.app/",
+      "permanent": true
+    }
+  ]
+}
